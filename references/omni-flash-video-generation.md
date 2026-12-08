@@ -1,10 +1,10 @@
-# Muse Video Generation
+# Omni Flash Video Generation
 
-Stage 6 of the pipeline. Generate one video clip per scene, using **Muse (muse.ai)** in the agent's own browser, from the approved scene reference images.
+Stage 8 of the pipeline. Generate one video clip per storyboard scene, using the **Omni Flash** tool already configured in the agent's own browser, from the approved scene reference images and the storyboard ([scene-planning.md](scene-planning.md)).
 
 ## Procedure
 
-1. Open muse.ai in your browser. Use the service as already configured; do not invent URLs, endpoints, or capabilities.
+1. Open the configured Omni Flash tool in your browser. Use it as already configured; do not invent URLs, endpoints, or capabilities for it.
 2. For each scene in the plan ([scene-planning.md](scene-planning.md)):
    - Upload the approved scene reference image from [duck-ai-image-generation.md](duck-ai-image-generation.md).
    - Prompt for the planned action and **handheld smartphone UGC camera movement**: slight natural shake, push-in, tilt, or pan exactly as planned.
@@ -21,7 +21,7 @@ Stage 6 of the pipeline. Generate one video clip per scene, using **Muse (muse.a
 
 ## Preservation rules
 
-- Creator identity (face, hair) stays locked to the reference still for the whole clip.
+- Creator identity (face, skin tone, hair, hand appearance) stays locked to the reference still and her Character Sheet for the whole clip; Identity Lock: STRICT.
 - Product appearance (shape, colors, packaging, label) stays identical to the reference still.
 - No new text, logos, price signs, people, or duplicate products appear mid-clip.
 - Environment stays a believable Walmart-style retail setting.

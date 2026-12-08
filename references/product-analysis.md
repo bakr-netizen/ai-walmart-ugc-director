@@ -1,27 +1,41 @@
-# Product Analysis
+# Product Analysis — Automatic Product Intelligence
 
-Stage 1 of the pipeline. Input: the single Walmart product image supplied by the user. Output: a factual product brief that every later stage must obey.
+Stage 1 of the pipeline. Input: the single Walmart product image supplied by the user — one of only two user inputs (creator name + product image). The user is never asked for the product name, price, category, description, target audience, or benefits; all of it is extracted here automatically. Output: a factual product brief that every later stage must obey.
 
-## Extract from the image
+## Automatic product intelligence
 
-- **Product category** — what kind of product this is.
-- **Product name** — only when readable in the image.
-- **Brand** — only when visible in the image.
-- **Packaging and colors** — box/bottle shape, dominant colors, label layout, any visible text.
-- **Visible characteristics** — size cues, materials, parts, how it appears to be used, quantity/count if printed.
-- **Price** — only if clearly readable in the image. If the price is blurry, partial, or absent, there is no price.
+After receiving the product image, automatically:
+
+1. **Identify the product** — what the item is.
+2. **Read the visible product name** when possible.
+3. **Detect the displayed price** when visible.
+4. **Analyze the product category.**
+5. **Identify visible product features** — size cues, materials, parts, how it appears to be used, quantity/count if printed.
+6. **Determine potential target customers** — who this product is for, inferred from the product itself.
+7. **Extract selling angles** — the strongest honest reasons to feature it, grounded only in visible facts.
+8. **Identify visual opportunities** — demonstrations, close-ups, in-use moments, and shelf/context shots the image suggests.
+
+Also record brand (only when visible), packaging and colors, label layout, and any visible text.
+
+## Missing information rule
+
+- If the price or product identity cannot be reliably determined, ask ONLY for the missing information — one short question about that one item, nothing else.
+- Unreadable optional details are not a blocker: proceed with a generic description ("this organizer", "this mug") and no price.
+- Never turn a missing detail into a request for the user to supply the brief, concept, hook, script, or scene descriptions. Those are always generated automatically.
 
 ## Truth rules (non-negotiable)
 
-- Never invent product facts, prices, discounts, savings, or specifications.
+- Never invent a price or product specifications. Never invent product facts, discounts, or savings either.
+- A price may be used only if it is clearly readable in the image. If the price is blurry, partial, or absent, there is no price.
 - Never state a "was" price, a percentage off, or a clearance claim unless the image itself clearly shows it.
-- Never guess a brand or product name from a similar-looking product. Unreadable means unnamed: describe it generically ("this organizer", "this mug").
+- Never guess a brand or product name from a similar-looking product.
 - Never claim features that are not visible or printed (capacity, battery life, materials, compatibility).
 - If the image shows a shelf tag, read it exactly; if any digit is uncertain, treat the price as unreadable.
+- Target customers and selling angles are interpretation, not facts: they guide the creative brief but never become spoken claims unless traceable to visible product facts.
 
 ## Fidelity notes for generation stages
 
-Record, for [duck-ai-image-generation.md](duck-ai-image-generation.md) and [muse-video-generation.md](muse-video-generation.md):
+Record, for [duck-ai-image-generation.md](duck-ai-image-generation.md) and [omni-flash-video-generation.md](omni-flash-video-generation.md):
 
 - Exact product shape and proportions.
 - Exact colors of product and packaging.
@@ -30,18 +44,23 @@ Record, for [duck-ai-image-generation.md](duck-ai-image-generation.md) and [muse
 
 ## Output format
 
-Write the brief into the production job file ([../workflows/production-job-template.md](../workflows/production-job-template.md)):
+Write the brief into the production job file ([../workflows/production-job-template.md](../workflows/production-job-template.md)). Every field is automatic — extracted from the image, never supplied by the user:
 
 ```
-PRODUCT BRIEF
-Category:
+PRODUCT BRIEF (all fields automatic)
+Product identity:
 Name (only if readable):
 Brand (only if visible):
-Packaging & colors:
-Visible characteristics:
 Price (only if clearly readable, else: none):
+Category:
+Visible features:
+Packaging & colors:
+Potential target customers:
+Selling angles:
+Visual opportunities:
 Fidelity must-preserve:
 Fidelity must-not-invent:
+Missing info requested from user (only if price/identity unreliable, else: none):
 ```
 
-Every script line, scene prompt, caption, and delivery text is checked against this brief. Anything not in the brief does not get claimed.
+Every creative brief, concept, script line, scene prompt, caption, and delivery text is checked against this brief. Anything not in the brief does not get claimed.

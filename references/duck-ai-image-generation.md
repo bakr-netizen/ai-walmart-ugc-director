@@ -1,6 +1,6 @@
 # Duck.ai Image Generation
 
-Stage 5 of the pipeline. Generate one scene reference image per planned scene, using **Duck.ai (duck.ai)** in the agent's own browser. These stills are the visual contract for the video stage: identity, product, framing, and environment are fixed here.
+Stage 7 of the pipeline (Image Generation). Generate one scene reference image per storyboard scene, using **Duck.ai (duck.ai)** in the agent's own browser. These stills are the visual contract for the video stage: identity, product, framing, and environment are fixed here.
 
 ## Procedure
 
@@ -28,7 +28,7 @@ The product in every still must be recognizably the exact product from the user'
 
 ## Creator identity rules
 
-- The creator's face and hair identity match her master references exactly.
+- The creator's face, skin tone, hair identity, and hand appearance match her Character Sheet exactly; clothing follows her clothing rules and the storyboard.
 - Expression and outfit follow the scene plan and her profile ([creator-profiles.md](creator-profiles.md)).
 - No other people in frame unless the scene plan explicitly calls for background shoppers — and even then, keep them blurred/secondary and never let them resemble another creator.
 

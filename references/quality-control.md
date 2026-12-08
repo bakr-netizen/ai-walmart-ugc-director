@@ -1,12 +1,12 @@
-# Quality Control
+# Quality Inspector (Quality Control)
 
-Stage 10 of the pipeline. Inspect the finished video before delivery. Nothing ships unchecked, and nothing is claimed finished unless the actual MP4 exists and has been checked.
+Stage 11 of the pipeline. Inspect the finished video before delivery. Nothing ships unchecked, and nothing is claimed finished unless the actual MP4 exists and has been checked.
 
 ## Verification checklist
 
 Watch the full video and verify every item:
 
-- [ ] **Creator identity** — correct creator, face and hair matching her master references in every appearance; no drift, no blending.
+- [ ] **Creator identity** — correct creator (never substituted), face, skin tone, hair, and hand appearance matching her Character Sheet in every appearance; clothing within her clothing rules; visibility per her settings; no drift, no blending.
 - [ ] **Product appearance** — shape, colors, packaging, and label identical to the user's image in every scene; no duplicates.
 - [ ] **No invented claims** — no price, discount, savings, specification, logo, label text, or price sign that was not in the product brief.
 - [ ] **Voiceover** — correct words, correct creator voice profile, natural delivery, fully intelligible.
@@ -19,7 +19,7 @@ Watch the full video and verify every item:
 
 ## Fix loop
 
-- If a scene fails, regenerate or correct **only that scene** whenever possible: new still ([duck-ai-image-generation.md](duck-ai-image-generation.md)), new clip ([muse-video-generation.md](muse-video-generation.md)), re-edit that segment, re-check.
+- If a scene fails, regenerate or correct **only that scene** whenever possible: new still ([duck-ai-image-generation.md](duck-ai-image-generation.md)), new clip ([omni-flash-video-generation.md](omni-flash-video-generation.md)), re-edit that segment, re-check.
 - If voiceover or captions fail, regenerate that layer only.
 - Re-run the full checklist after any fix; a fix must not break sync or duration.
 - Record every failure and fix in the production job file.
@@ -29,7 +29,7 @@ Watch the full video and verify every item:
 Write a short report for delivery ([../workflows/final-delivery-checklist.md](../workflows/final-delivery-checklist.md)):
 
 ```
-QUALITY REPORT
+QUALITY INSPECTOR REPORT
 Creator / identity check:
 Product fidelity check:
 Claims check (brief-traceable):

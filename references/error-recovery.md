@@ -9,7 +9,7 @@ Robust per-stage recovery. The principle: **fix the failed unit, never restart t
 - If identity keeps drifting, strengthen the reference set (add angle/expression references) before retrying again.
 - After repeated failures on one scene, simplify that scene in the plan (e.g., B-roll instead of creator close-up), record the change in the job file, and continue.
 
-## Video generation fails (Muse)
+## Video generation fails (Omni Flash)
 
 - Retry the failed scene only, with an improved motion prompt: less movement, camera-led motion, clearer action.
 - If the clip morphs the product or face, reduce requested motion further — a near-static handheld clip beats a distorted one.
@@ -32,11 +32,15 @@ Robust per-stage recovery. The principle: **fix the failed unit, never restart t
 - If sign-in is required and no session is configured, tell the user the one action needed (sign in once in the agent's browser). Never ask for credentials in chat.
 - Complete every stage that does not depend on the blocked service, so work resumes instantly once unblocked.
 
-## Missing inputs
+## Missing inputs / missing creator
 
-- No product image or no creator selected: ask once, briefly, for the missing input. These are the only routine questions allowed.
-- Unreadable product details are not a blocker: proceed with generic description and no price, per [product-analysis.md](product-analysis.md).
+- The skill requires ONLY TWO user inputs: creator name and one Walmart product image. If one is missing, ask once, briefly, for that input only.
+- Never ask the user to manually provide product name, price, category, description, target audience, product benefits, video concept, hook, voiceover script, or scene descriptions — all are generated automatically.
+- If the price or product identity cannot be reliably determined from the image, ask ONLY for that missing information. Never invent a price or product specifications.
+- Other unreadable product details are not a blocker: proceed with generic description and no price, per [product-analysis.md](product-analysis.md).
+- If the named creator does not exist (no Character Sheet / Creator Identity configuration), explain that the Character Sheet must first be created before production can start. Never substitute another creator.
+- The concept selection (stage 5) is the user's only creative input; if no concept is selected yet, present the three generated concepts — do not write the script around an unselected concept.
 
 ## Honesty rule
 
-Never claim a video is finished unless the actual MP4 exists and has been checked against [quality-control.md](quality-control.md). Partial results are reported as partial, with the exact stage that failed and what was tried.
+Never claim a video is finished unless the actual MP4 exists and has been checked by the Quality Inspector ([quality-control.md](quality-control.md)). Partial results are reported as partial, with the exact stage that failed and what was tried.

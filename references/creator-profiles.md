@@ -2,7 +2,7 @@
 
 Four creators. One per video. Each creator is a separate, locked identity: consistent face, consistent hair identity, distinct voice profile, own personality and speaking style, independent character reference images. Outfit references may vary per production; identity never does. **Never mix creator identities** — no blended faces, no swapped hair, no borrowed voices.
 
-Master references are generated during initial setup if they do not exist, then reused for every production. See [character-sheet-system.md](character-sheet-system.md).
+Each creator's Character Sheet and Creator Identity configuration are created once during initial setup, then retrieved by name and reused for every production. See [character-sheet-system.md](character-sheet-system.md).
 
 ---
 
@@ -48,10 +48,13 @@ Master references are generated during initial setup if they do not exist, then 
 
 ---
 
-## Selection and lock procedure
+## Selection and lock procedure (automatic creator selection)
 
-1. Read the creator name from the user's input. If no creator was selected, ask once; do not guess.
-2. Load that creator's profile from this file and her master references from `assets/<creator>/`.
-3. If master references do not exist, generate them now per [character-sheet-system.md](character-sheet-system.md), save them, and reuse them from then on.
-4. Apply the creator's angle, personality, speaking style, and voice profile to the script ([script-generation.md](script-generation.md)), scene plan ([scene-planning.md](scene-planning.md)), image generation ([duck-ai-image-generation.md](duck-ai-image-generation.md)), and voiceover ([voiceover-system.md](voiceover-system.md)).
-5. The creator appears selectively — hook, key demonstration, CTA moment. Remaining scenes are product B-roll. She does not need to be in every second; she must be unmistakably herself in every second she appears.
+The user enters the creator name only — one of the two mandatory inputs. Everything else is retrieved from existing configuration; never ask the user to describe the creator.
+
+1. Read the creator name from the user's input. If no creator name was given, ask once for the name only; do not guess.
+2. Retrieve the matching existing Character Sheet and Creator Identity configuration: her profile in this file plus her master references and identity card under `assets/<creator>/` (see [character-sheet-system.md](character-sheet-system.md)).
+3. Apply the full locked identity: exact character identity, face and appearance consistency, skin tone, hair, clothing rules, hand appearance, creator visibility settings, and **Identity Lock: STRICT**.
+4. **Never substitute another creator.** If the named creator does not exist — no Character Sheet / Creator Identity configuration on file — stop and explain that the Character Sheet must first be created (initial setup, [character-sheet-system.md](character-sheet-system.md)) before a production with her can start. Do not silently use a different creator, and do not invent an identity on the fly mid-production.
+5. Apply the creator's angle, personality, speaking style, and voice profile to the creative brief and concepts ([script-generation.md](script-generation.md)), storyboard ([scene-planning.md](scene-planning.md)), image generation ([duck-ai-image-generation.md](duck-ai-image-generation.md)), Omni Flash video generation ([omni-flash-video-generation.md](omni-flash-video-generation.md)), and voiceover ([voiceover-system.md](voiceover-system.md)).
+6. The creator appears selectively per her visibility settings — hook, key demonstration, CTA moment. Remaining scenes are product B-roll. She does not need to be in every second; she must be unmistakably herself in every second she appears.

@@ -1,26 +1,27 @@
 # AI Walmart UGC Director
 
-An autonomous Agent Skill that turns **one Walmart product image + one selected AI creator** into one complete, ready-to-post UGC video — script, scene images, video clips, voiceover, captions, and edit included.
+An autonomous Agent Skill that turns **only two user inputs — a creator name + one Walmart product image** — into one complete, ready-to-post UGC video: creative brief, three concepts, script, storyboard, scene images, video clips, voiceover, captions, and edit included.
 
-> **ONE PRODUCT IMAGE + ONE CREATOR = ONE COMPLETE UGC VIDEO.**
+> **ONE CREATOR NAME + ONE PRODUCT IMAGE = ONE COMPLETE UGC VIDEO.**
 
-The user never writes scripts, creates prompts, plans scenes, generates media, edits clips, or approves intermediate stages. The agent directs the entire production and delivers the finished package. Publishing is always manual.
+The two-input requirement is mandatory. The user is never asked for the product name, price, category, description, target audience, benefits, video concept, hook, voiceover script, or scene descriptions — all of it is automatically extracted from the image, retrieved from existing creator configuration, or generated. The user's only other interaction is selecting one of three generated creative concepts. Publishing is always manual.
 
 ## What it does
 
-Given a product photo and a creator name, the skill directs the agent to:
+Given only a creator name and a product image, the skill directs the agent to:
 
-1. Analyze the product image (only what is actually visible — no invented prices or claims).
-2. Load the selected creator's locked identity and master references.
-3. Write a short American-English UGC script with a hook in the first 1.5 seconds and a ZIP-code comment CTA.
-4. Plan ~15 seconds of scenes: selective creator appearances plus product B-roll.
-5. Generate scene reference images on Duck.ai in the agent's own browser.
-6. Generate video clips on Muse in the agent's own browser, handheld smartphone UGC style.
-7. Generate the creator voiceover with the best voice tool in the agent's environment.
-8. Burn in synchronized captions.
-9. Edit everything into one MP4 (9:16, 720p, ~15 seconds).
-10. Run quality control and regenerate only any failed scene.
-11. Deliver the MP4 with a title, social caption, hashtags, cover concept, and quality report.
+1. Run automatic product intelligence on the image: identify the product, read the visible name, detect the displayed price, analyze the category, identify visible features, determine potential target customers, extract selling angles, and identify visual opportunities (no invented prices or claims; ask only for genuinely missing price/identity info).
+2. Load the named creator's existing Character Sheet and Creator Identity configuration (Identity Lock: STRICT; never substitute another creator — if she does not exist, her Character Sheet must first be created).
+3. Generate a creative brief automatically.
+4. Generate three creative concepts automatically.
+5. Let the user select one concept — their only creative input.
+6. Write the voiceover script (hook in the first 1.5 seconds, ZIP-code comment CTA) and storyboard ~15 seconds of scenes.
+7. Generate scene reference images on Duck.ai in the agent's own browser.
+8. Generate video clips with Omni Flash in the agent's own browser, handheld smartphone UGC style.
+9. Generate the creator voiceover and burn in synchronized captions.
+10. Edit and assemble everything into one MP4 (9:16, 720p, ~15 seconds).
+11. Run the Quality Inspector and regenerate only any failed scene.
+12. Deliver the MP4 with a title, social caption, hashtags, cover concept, and quality report.
 
 ## Supported creators
 
@@ -31,40 +32,39 @@ Given a product photo and a creator name, the skill directs the agent to:
 | **Patricia** | Home and family finds | Friendly, relatable, warm, natural |
 | **Linda** | Hidden clearance finds | Confident, experienced, assured, conversational |
 
-Each creator has a separate identity: consistent face, consistent hair identity, a distinct voice profile, her own personality and speaking style, and independent character reference images. Outfits may vary per production. Identities are never mixed. Master character references are generated once during initial setup (if they do not already exist) and reused for every later production.
+Each creator has a separate identity: consistent face and appearance, skin tone, hair identity, hand appearance, clothing rules, visibility settings, a distinct voice profile, her own personality and speaking style, and independent character reference images. Identities are never mixed and a creator is never substituted. Her Character Sheet and Creator Identity configuration are created once during initial setup and retrieved by name for every later production; if a named creator does not exist, the Character Sheet must first be created.
 
-## Required user inputs
+## Required user inputs — only two (mandatory)
 
-Exactly two:
+1. **Creator Name:** Jessica, Karen, Patricia, or Linda.
+2. **One Walmart Product Image.**
 
-1. **One Walmart product image.**
-2. **One creator name:** Jessica, Karen, Patricia, or Linda.
-
-Nothing else. No script, no prompts, no scene plan, no approvals.
+The user must NOT be asked to manually provide: product name, product price, product category, product description, target audience, product benefits, video concept, hook, voiceover script, or scene descriptions. All other information is automatically extracted, retrieved from existing configuration, or requested only when genuinely unavailable (e.g. an unreliable price or product identity). The user also selects one of the three generated creative concepts.
 
 ## Example
 
 USER INPUT:
-Product image + Creator: Linda.
+Creator: Linda + [product image]
 
 EXPECTED RESULT:
-Complete 15-second Walmart UGC video and social media package.
+Three creative concepts to choose from, then a complete 15-second Walmart UGC video and social media package.
 
 ## Production workflow
 
 ```
-Product image + Creator
-  → 1  Product analysis        (visible facts only, never invented)
-  → 2  Creator selection       (identity lock: STRICT)
-  → 3  Script generation       (hook ≤1.5s, ZIP-code CTA)
-  → 4  Scene planning          (~15s, creator + B-roll)
-  → 5  Duck.ai images          (scene references, browser)
-  → 6  Muse video clips        (handheld UGC, browser)
-  → 7  Voiceover               (creator voice profile)
-  → 8  Captions                (burned-in, synchronized)
-  → 9  Editing                 (MP4 9:16 720p ~15s)
-  → 10 Quality control         (regenerate failed scenes only)
-  → 11 Final delivery          (MP4 + social package, manual publish)
+Creator Name + Product Image
+→ Product Analysis
+→ Creator Identity Loading
+→ Creative Brief
+→ Three Creative Concepts
+→ User selects concept
+→ Voiceover and Storyboard
+→ Image Generation
+→ Omni Flash Video Generation
+→ Voiceover and Captions
+→ Editing and Assembly
+→ Quality Inspector
+→ Final Video Delivery
 ```
 
 ## Output specifications
@@ -85,18 +85,18 @@ Then place/symlink `ai-walmart-ugc-director/` where your agent loads skills from
 
 ## How to run
 
-Send your agent one product image and one creator name, for example:
+Send your agent only a creator name and one product image, for example:
 
-> [product image attached] Creator: Linda
+> Creator: Linda [product image attached]
 
-The agent loads [SKILL.md](SKILL.md), follows the pipeline autonomously, and returns the finished MP4 and social package.
+The agent loads [SKILL.md](SKILL.md), runs product analysis and creator loading automatically, presents three creative concepts for you to select from, then produces and returns the finished MP4 and social package.
 
 ## Browser automation architecture
 
 The skill is browser-first and requires no API connections in this version. The agent uses its own browser and the tools already configured in its environment:
 
 - **Duck.ai** (duck.ai) for scene reference image generation.
-- **Muse** (muse.ai) for video clip generation.
+- **Omni Flash** (the tool already configured in the agent's browser) for video clip generation.
 - The best **voice generation tool** available in the agent environment.
 - The available **video editing/rendering tool** for assembly and export.
 
@@ -118,8 +118,9 @@ ai-walmart-ugc-director/
 ## Rules that never bend
 
 - Never invent product facts, prices, discounts, savings, or specifications.
-- Never mix creator identities; identity lock is strict.
+- Only two user inputs (creator name + product image); never ask for product details, audience, benefits, concept, hook, script, or scene descriptions.
+- Never mix or substitute creator identities; identity lock is strict. A creator with no Character Sheet must have one created first.
 - Never redesign the product, its packaging, shape, or colors; never invent logos, labels, or price signs.
 - Always end with a ZIP-code comment CTA; no generic follow/like CTAs.
-- Never claim a video is finished unless the MP4 exists and passed QC.
+- Never claim a video is finished unless the MP4 exists and passed the Quality Inspector.
 - Never publish automatically.

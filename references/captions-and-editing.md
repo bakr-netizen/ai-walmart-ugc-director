@@ -1,6 +1,6 @@
 # Captions and Editing
 
-Stages 8–9 of the pipeline: burned-in captions, then full assembly and export, using the video editing/rendering tool available in the agent environment.
+Stages 9–10 of the pipeline: burned-in captions (with the voiceover), then Editing and Assembly — full assembly and export, using the video editing/rendering tool available in the agent environment.
 
 ## Captions
 
@@ -36,4 +36,4 @@ Assemble in scene-plan order ([scene-planning.md](scene-planning.md)):
 - Captions never cover the product label or the creator's mouth for extended stretches.
 - File plays start to finish without errors.
 
-Then hand off to [quality-control.md](quality-control.md). If editing/rendering fails, attempt another available rendering method before reporting a blocker ([error-recovery.md](error-recovery.md)).
+Then hand off to the Quality Inspector ([quality-control.md](quality-control.md)). If editing/rendering fails, attempt another available rendering method before reporting a blocker ([error-recovery.md](error-recovery.md)).

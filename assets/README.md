@@ -14,7 +14,7 @@ assets/
 
 ## How assets get here
 
-- On first use of a creator, if her folder has no approved references, the agent generates her character sheet during initial setup and saves it here. See [../references/character-sheet-system.md](../references/character-sheet-system.md).
+- Character Sheets are created during initial setup and saved here. During production the user gives only the creator name and her existing Character Sheet / Creator Identity configuration is retrieved automatically. If a named creator has no sheet here, she does not exist yet: the agent explains the Character Sheet must first be created and never substitutes another creator. See [../references/character-sheet-system.md](../references/character-sheet-system.md).
 - Approved references are reused for every later production. They are never regenerated, swapped, or blended between creators.
 - Outfit references may be added over time; face and hair identity never change.
 

@@ -5,11 +5,13 @@
 
 Each creator (Jessica, Karen, Patricia, Linda) owns an independent identity. This file defines how her master references are created once, stored, and enforced on every production.
 
-## When to generate
+## When to generate — and the missing-creator rule
 
-- During initial setup, before the first production with a creator, check `assets/<creator>/` for approved master references.
+- Character Sheets are created during initial setup, before the first production with a creator — not improvised mid-production.
+- During a production, the user supplies only the creator name. Retrieve the matching existing Character Sheet and Creator Identity configuration from `assets/<creator>/` and apply it: exact character identity, face and appearance consistency, skin tone, hair, clothing rules, hand appearance, creator visibility settings, Identity Lock: STRICT.
 - If approved references exist, reuse them. Never regenerate an approved identity.
-- If none exist, generate the full character sheet now, save it, and treat it as locked from that moment.
+- **If the creator does not exist** (no Character Sheet / Creator Identity configuration on file), stop and explain that the Character Sheet must first be created in initial setup before production can start. Never substitute another creator.
+- Initial setup generation: if no sheet exists yet, generate the full character sheet, save it, and treat it as locked from that moment.
 
 ## What a character sheet contains
 
@@ -21,7 +23,7 @@ Generate and store, per creator:
 4. **Hair identity reference** — her fixed hairstyle, color, length, and parting, shown clearly. Hair identity is part of the lock.
 5. **Full/upper-body reference** — proportions and posture for in-store scenes.
 6. **Outfit references** — a small set of everyday outfits. Outfits may vary per production; they are the only visual element allowed to change freely.
-7. **Identity card** (`identity.md` in her folder) — written lock: face description, hair identity, approximate age range, distinguishing features, voice profile summary, personality keywords. The written card is the fallback reference when an image tool cannot accept uploads.
+7. **Identity card** (`identity.md` in her folder) — written lock: face description, skin tone, hair identity, approximate age range, distinguishing features, hand appearance, clothing rules, creator visibility settings, voice profile summary, personality keywords. Together with the reference images this is the Creator Identity configuration retrieved by name on every production. The written card is the fallback reference when an image tool cannot accept uploads.
 
 ## Generation procedure
 
@@ -37,7 +39,7 @@ Generate and store, per creator:
 - Every video clip of the creator is generated from a scene reference image that already carries her locked identity.
 - The voiceover always uses her voice profile from [creator-profiles.md](creator-profiles.md) and [voiceover-system.md](voiceover-system.md).
 - Never blend two creators, never borrow another creator's hair, face, or voice, never "improve" or age-shift the face between productions.
-- Quality control ([quality-control.md](quality-control.md)) compares every creator frame against the master face. A drifted face is a failed scene: regenerate that scene only.
+- The Quality Inspector ([quality-control.md](quality-control.md)) compares every creator frame against the master face. A drifted face is a failed scene: regenerate that scene only.
 
 ## Storage layout
 

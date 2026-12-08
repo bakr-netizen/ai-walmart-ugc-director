@@ -1,6 +1,6 @@
-# Scene Planning
+# Storyboard / Scene Planning
 
-Stage 4 of the pipeline. Input: product brief, creator profile, script. Output: a scene-by-scene plan totaling ~15 seconds, ready for image and video generation.
+Stage 6 of the pipeline (Voiceover and Storyboard), alongside the script in [script-generation.md](script-generation.md). Input: product brief, loaded creator identity, the user-selected concept, and its voiceover script. Scene descriptions are generated automatically — never ask the user for them. Output: a scene-by-scene storyboard totaling ~15 seconds, ready for image generation and Omni Flash video generation.
 
 ## Decide for every scene
 
@@ -28,8 +28,8 @@ The creator appears selectively. B-roll carries product detail; the creator carr
 - Raw smartphone UGC look throughout: vertical 9:16 framing, natural store lighting, slight handheld imperfection.
 - Walmart-style retail environment: aisles, shelves, endcaps, carts — generic retail surroundings, no invented signage text, no invented price signs.
 - One product, exactly as analyzed. No duplicates, no variants, no redesigned packaging.
-- Clothing may vary per production; identity (face, hair) never does.
-- Every scene must be generatable as one still reference image ([duck-ai-image-generation.md](duck-ai-image-generation.md)) and one short clip ([muse-video-generation.md](muse-video-generation.md)). If a scene needs complex multi-step action, split it.
+- Clothing follows the creator's clothing rules and may vary per production within them; identity (face, skin tone, hair, hand appearance) never does. Creator appearances follow her visibility settings.
+- Every scene must be generatable as one still reference image ([duck-ai-image-generation.md](duck-ai-image-generation.md)) and one short clip ([omni-flash-video-generation.md](omni-flash-video-generation.md)). If a scene needs complex multi-step action, split it.
 - Movement comes from the camera, not from the product morphing or transforming.
 
 ## Output format
@@ -37,7 +37,7 @@ The creator appears selectively. B-roll carries product detail; the creator carr
 Write into the production job file, one block per scene:
 
 ```
-SCENE PLAN (total ~15s)
+STORYBOARD / SCENE PLAN (total ~15s)
 Scene 1 | 0.0–2.0s | creator | visual: ... | camera: ... | transition: cut | VO: "..."
 Scene 2 | 2.0–5.0s | b-roll  | visual: ... | camera: ... | transition: cut | VO: "..."
 ...

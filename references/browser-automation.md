@@ -7,16 +7,16 @@ This skill is browser-first. The agent uses **its own browser** and the tools al
 | Stage | Service | Used for |
 |---|---|---|
 | Image generation | Duck.ai (duck.ai) | Scene reference images from product + creator references |
-| Video generation | Muse (muse.ai) | One handheld-UGC clip per scene from the reference stills |
+| Video generation | Omni Flash (tool already configured in the agent browser) | One handheld-UGC clip per storyboard scene from the reference stills |
 | Voiceover | Best voice tool in the agent environment | Creator voice profile delivery |
 | Editing | Available editing/rendering tool | Assembly, captions, MP4 export |
 
 ## Rules
 
 - **Browser automation first.** Open the service in your own browser and operate it there.
-- **Do not invent** website URLs, API endpoints, or capabilities. The only named services are duck.ai and muse.ai; everything else is "the tool already configured in your environment".
-- **Reuse configured services.** If Duck.ai or Muse is already set up/logged in in your browser, use it as-is.
-- **Minimize user effort.** Do not ask the user to manually write prompts, and do not ask them to upload the same image repeatedly unless the actual tool requires it. The user's product image and the stored creator references are reused across scenes by you.
+- **Do not invent** website URLs, API endpoints, or capabilities. The only named service with a domain is duck.ai; Omni Flash and everything else is "the tool already configured in your environment".
+- **Reuse configured services.** If Duck.ai or Omni Flash is already set up/logged in in your browser, use it as-is.
+- **Minimize user effort — two inputs only.** The user provides only a creator name and one product image (plus selecting one of three generated concepts). Never ask the user for product name, price, category, description, target audience, benefits, concept, hook, script, or scene descriptions, and do not ask them to upload the same image repeatedly unless the actual tool requires it. The user's product image and the stored creator references are reused across scenes by you.
 - **One stage at a time.** Finish and inspect each generation before starting the next; a bad still becomes a bad clip.
 - **Save everything locally** into the production folder with scene-numbered names, so any single scene can be regenerated without touching the rest.
 

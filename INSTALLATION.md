@@ -3,11 +3,11 @@
 ## What you need
 
 - An AI agent that loads Agent Skills (a folder containing `SKILL.md` with YAML frontmatter).
-- The agent's own browser, able to open **duck.ai** and **muse.ai**.
+- The agent's own browser, able to open **duck.ai**, with the **Omni Flash** video tool already configured in it.
 - A voice generation tool available in the agent environment (any female American-English creator-style voice).
 - A video editing/rendering tool available in the agent environment (anything that can assemble clips, mix voiceover, burn captions, and export MP4 9:16 720p).
 
-No API keys are required by this version of the skill. Duck.ai and Muse are used through the agent's browser.
+No API keys are required by this version of the skill. Duck.ai and Omni Flash are used through the agent's browser.
 
 ## Install from GitHub
 
@@ -36,25 +36,25 @@ Confirm all of these exist inside the skill folder:
 - `workflows/` with 3 files
 - `assets/README.md`
 
-Then ask your agent to list or describe the skill. It should recognize **ai-walmart-ugc-director** and its trigger: one Walmart product image plus one creator (Jessica, Karen, Patricia, or Linda).
+Then ask your agent to list or describe the skill. It should recognize **ai-walmart-ugc-director** and its trigger: only two inputs — a creator name (Jessica, Karen, Patricia, or Linda) plus one Walmart product image.
 
 ## First-run creator setup
 
-The four creators need master character references before the first production:
+The four creators need an existing Character Sheet and Creator Identity configuration before the first production — during production the user supplies only the creator name and the system retrieves her configuration automatically. If a named creator does not exist, the agent explains that the Character Sheet must first be created; it never substitutes another creator.
 
 1. Check `assets/` for existing approved master references per creator.
-2. If none exist, the agent generates them during initial setup, following [references/character-sheet-system.md](references/character-sheet-system.md): one character sheet per creator (face, hair identity, angles, expressions, outfit references).
+2. If none exist, create them during this initial setup, following [references/character-sheet-system.md](references/character-sheet-system.md): one character sheet per creator (face, skin tone, hair identity, hand appearance, clothing rules, visibility settings, angles, expressions, outfit references).
 3. Store each creator's approved references under `assets/<creator>/` and reuse them for every production. Never regenerate or swap an approved identity mid-series.
 
-Identity lock is strict: a creator's face and hair identity never change between videos, and creators are never blended.
+Identity Lock is STRICT: a creator's identity never changes between videos, and creators are never blended or substituted.
 
 ## Run your first production
 
-Send the agent exactly two things:
+Send the agent ONLY TWO inputs — a creator name and one Walmart product image. Do not add product name, price, category, description, target audience, benefits, concept, hook, script, or scene descriptions; all of that is automatic.
 
-> [one Walmart product image] Creator: Linda
+> Creator: Linda [one Walmart product image]
 
-The agent runs the full pipeline autonomously — analysis, script, scenes, Duck.ai images, Muse clips, voiceover, captions, edit, QC — and delivers the MP4 plus title, caption, hashtags, cover concept, and quality report. Publishing is manual.
+The agent runs automatic product intelligence and creator identity loading, generates a creative brief and three creative concepts, and asks you to select one concept. It then produces the voiceover and storyboard, Duck.ai images, Omni Flash clips, voiceover and captions, editing and assembly, and Quality Inspector pass — and delivers the MP4 plus title, caption, hashtags, cover concept, and quality report. Publishing is manual.
 
 ## Uploading this repository to GitHub yourself
 

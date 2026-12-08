@@ -1,6 +1,6 @@
 # Voiceover System
 
-Stage 7 of the pipeline. Generate the voiceover from the exact script text ([script-generation.md](script-generation.md)) using the best voice generation tool already available in the agent environment.
+Stage 9 of the pipeline (Voiceover and Captions). Generate the voiceover from the exact script text ([script-generation.md](script-generation.md)) using the best voice generation tool already available in the agent environment.
 
 ## Delivery requirements
 
