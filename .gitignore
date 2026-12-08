@@ -1,0 +1,31 @@
+# Generated production media (keep the repo text-only)
+*.mp4
+*.mov
+*.webm
+*.mp3
+*.wav
+*.m4a
+
+# Working folders created during productions
+productions/
+output/
+tmp/
+temp/
+
+# Creator master reference images are local assets, not source.
+# Remove these lines if you want to version approved references.
+assets/jessica/
+assets/karen/
+assets/patricia/
+assets/linda/
+
+# OS and editor noise
+.DS_Store
+Thumbs.db
+*.swp
+*~
+.vscode/
+.idea/
+
+# Archives
+*.zip
