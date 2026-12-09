@@ -38,3 +38,7 @@ If voice generation fails, use another available voice tool if one is configured
 ## V3 Voice Personality Engine (§3.3)
 
 Each creator keeps an independent, recognizable voice identity across productions. Adapt emotional delivery to each scene — excitement, surprise, curiosity, humor, confidence, natural conversational reactions — without changing the voice identity itself. The same emotion is played differently by Jessica, Karen, Patricia, and Linda. A take that sounds like a different person, or flat for its beat, is regenerated (§3.13). Detail: [creative-intelligence-engines.md](creative-intelligence-engines.md).
+
+## V4 integration
+
+Voiceover is directed by the Advanced Audio Director ([v4-audio-director.md](v4-audio-director.md)): permanent Creator voice identity, scene-matched emotional delivery, synchronized ambient/SFX design, balanced levels, no robotic announcer style.

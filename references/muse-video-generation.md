@@ -39,3 +39,7 @@ A failed clip is regenerated for that scene only, with an improved prompt. Never
 ## V3 consistency (§3.4) and recovery (§3.13)
 
 Clips must preserve scene continuity — creator facial identity, hair/appearance, product identity/packaging, outfit within connected scenes, Walmart environment, lighting, and handheld camera continuity — under Strict Creator Identity Lock and Product Identity Lock. A Muse video-generation failure means regenerating the affected clip only, preserving successful clips. Detail: [creative-intelligence-engines.md](creative-intelligence-engines.md), [quality-learning-engines.md](quality-learning-engines.md).
+
+## V4 integration
+
+Generated scenes pass Stage 10 Video Inspection (Realism Director + Product Interaction Director); defective scenes are repaired or regenerated individually, with product B-roll preferred over unrealistic interaction. Camera behavior follows [v4-camera-director.md](v4-camera-director.md).

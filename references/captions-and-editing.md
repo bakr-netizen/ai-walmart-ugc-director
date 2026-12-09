@@ -41,3 +41,7 @@ Then hand off to the Quality Inspector ([quality-control.md](quality-control.md)
 ## V3 Standard Editing Enhancement (§3.10)
 
 Preserve the V2 editing workflow and specifications: vertical 9:16, 15-second default duration, 720p output, burned-in captions, natural transitions, fast-paced editing, appropriate sound effects, natural background ambience, American female voiceover. Enhancement is polish within those specs — tighter reaction cuts, clean levels under the voiceover, store ambience that never masks speech — never a format change. Detail: [quality-learning-engines.md](quality-learning-engines.md).
+
+## V4 integration
+
+Editing is directed by the Professional Editing Director ([v4-professional-editing.md](v4-professional-editing.md)) within preserved specs (15s, 9:16, 720p, burned-in accurate synchronized captions, natural transitions, no dead time/clipping/abrupt cuts, authentic UGC style).

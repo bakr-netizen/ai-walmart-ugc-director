@@ -1,8 +1,8 @@
-# AI Walmart UGC Director — V3
+# AI Walmart UGC Director — V4
 
-An autonomous Agent Skill (AI Walmart UGC Studio V3) that turns **only two user inputs — a creator name + one Walmart product image** — into one complete, ready-to-post UGC video: creative brief, three internal concepts, viral chaos dual hook, original script, storyboard, scene images, video clips, voiceover, captions, edit, strict quality control, and production-history learning included.
+An autonomous Agent Skill (AI Walmart UGC Studio V4 — Professional Production Upgrade, V2 + V3 + V4) that turns **only two user inputs — one Walmart product image + one Creator selection** — into one complete 15-second vertical UGC video: AI Hook Intelligence (five internal concepts), realism/camera/scene/audio/product-interaction direction, Duck.ai images, Muse video, voiceover, burned-in captions, professional editing, Final Video Quality Gate on the actual MP4, and production-history learning included.
 
-V3 is an intelligence, creativity, and quality upgrade on the preserved V2 core — not a replacement. **Golden Rule: never remove, weaken, or break an existing V2 feature to implement a V3 improvement.** V2 Core + V3 Intelligence Upgrade = AI Walmart UGC Studio V3.
+V4 is a professional production upgrade on the preserved V2 + V3 foundation — not a rebuild. **Golden Rule: never remove, weaken, or break an existing V2 or V3 feature to implement a V4 improvement.** The result must look like authentic American Walmart UGC filmed by a real shopper on a smartphone, never a cinematic commercial.
 
 > **ONE CREATOR NAME + ONE PRODUCT IMAGE = ONE COMPLETE UGC VIDEO.**
 
@@ -15,7 +15,7 @@ Given only a creator name and a product image, the skill directs the agent to:
 1. Run automatic product intelligence on the image: identify the product, read the visible name, detect the displayed price, analyze the category, identify visible features, determine potential target customers, extract selling angles, and identify visual opportunities (no invented prices or claims; ask only for genuinely missing price/identity info).
 2. Load the named creator's existing Character Sheet and Creator Identity configuration (Identity Lock: STRICT; never substitute another creator — if she does not exist, her Character Sheet must first be created).
 3. Generate a creative brief automatically.
-4. Generate three creative concepts internally and select the best itself (no intermediate approval).
+4. Generate five genuinely different Hook concepts internally, evaluate them on 9 criteria, and select the strongest itself (no intermediate approval; concepts never shown to the user).
 5. Match a viral chaos dual hook to the product and write an original American UGC script (hook inside 1.5 seconds, natural ZIP-code CTA).
 6. Storyboard ~15 seconds of scenes with scene consistency planned in.
 7. Generate scene reference images on Duck.ai in the agent's own browser.
@@ -58,7 +58,7 @@ Creator Name + Product Image
 → Product Analysis
 → Creator Identity Loading
 → Creative Brief
-→ Three Creative Concepts (internal)
+→ Five Internal Hook Concepts (agent selects)
 → Agent selects the best concept (no intermediate approval)
 → Voiceover and Storyboard
 → Image Generation (Duck.ai)
@@ -130,4 +130,17 @@ ai-walmart-ugc-director/
 
 ## V3 intelligence systems
 
-Fourteen systems (§3.1–§3.14) upgrade creativity, consistency, quality, and learning on the preserved V2 core: Viral Chaos Hook Intelligence (40-hook library, inspiration not templates), American UGC Script Intelligence, Voice Personality Engine, Scene Consistency Engine, Strict Quality Control Engine (ten criteria, reject-and-correct), Anti-Repetition Engine, Product-to-Hook Matching, Dual Hook Synchronization, Product Presentation Intelligence, Standard Editing Enhancement, Learning & Improvement Engine (persistent production history; reference-based learning, not fine-tuning), Performance Intelligence (optional, only with user-supplied stats), Smart Error Recovery, and Autonomous Creative Director. Full index in [SKILL.md](SKILL.md); verification in [workflows/v3-compatibility-testing.md](workflows/v3-compatibility-testing.md). Anything beyond V3 scope is reserved for V4.
+Fourteen systems (§3.1–§3.14) upgrade creativity, consistency, quality, and learning on the preserved V2 core: Viral Chaos Hook Intelligence (40-hook library, inspiration not templates), American UGC Script Intelligence, Voice Personality Engine, Scene Consistency Engine, Strict Quality Control Engine (ten criteria, reject-and-correct), Anti-Repetition Engine, Product-to-Hook Matching, Dual Hook Synchronization, Product Presentation Intelligence, Standard Editing Enhancement, Learning & Improvement Engine (persistent production history; reference-based learning, not fine-tuning), Performance Intelligence (optional, only with user-supplied stats), Smart Error Recovery, and Autonomous Creative Director. Full index in [SKILL.md](SKILL.md); verification in [workflows/v3-compatibility-testing.md](workflows/v3-compatibility-testing.md). V4 adds the eight professional production systems documented below.
+
+## V4 systems
+
+1. AI Hook Intelligence — [references/v4-hook-intelligence.md](references/v4-hook-intelligence.md) + 40-reference learning library in 8 categories: [references/v4-hook-learning-library.md](references/v4-hook-learning-library.md)
+2. Realism Director — [references/v4-realism-director.md](references/v4-realism-director.md)
+3. Cinematic Camera Director — [references/v4-camera-director.md](references/v4-camera-director.md)
+4. Advanced Scene Director — [references/v4-scene-director.md](references/v4-scene-director.md)
+5. Advanced Audio Director — [references/v4-audio-director.md](references/v4-audio-director.md)
+6. Advanced Product Interaction Director — [references/v4-product-interaction.md](references/v4-product-interaction.md)
+7. Professional Editing Director — [references/v4-professional-editing.md](references/v4-professional-editing.md)
+8. Final Video Quality Gate (PASS / REPAIR / REGENERATE on the actual MP4) — [references/v4-final-quality-gate.md](references/v4-final-quality-gate.md)
+
+All V2 + V3 features, libraries, engines, and production memory remain operational. V4 scope is strictly these eight systems — no Creative Diversity Engine, marketing automation, audience targeting, performance strategy, affiliate optimization, extra inputs, approval stages, external APIs, or paid services.

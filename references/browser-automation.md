@@ -34,3 +34,7 @@ This skill is browser-first. The agent uses **its own browser** and the tools al
 ## V3 note
 
 Browser architecture is preserved unchanged in V3 (Golden Rule): Duck.ai image generation, Muse video generation, environment voice and editing tools, no API connections required. V3 intelligence systems run in the agent's direction of these tools, not in new integrations. Anything beyond V3 scope is reserved for V4.
+
+## V4 note
+
+Browser workflow unchanged: Duck.ai for images, Muse for video, existing voiceover/editing tools. No APIs or new services unless explicitly authorized. Browser failures follow [error-recovery.md](error-recovery.md).

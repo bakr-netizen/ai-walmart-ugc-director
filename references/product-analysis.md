@@ -68,3 +68,7 @@ Every creative brief, concept, script line, scene prompt, caption, and delivery 
 ## V3 Product-to-Hook Matching (§3.7)
 
 The product brief feeds hook selection: match the product's real characteristics and intended use to suitable hooks and storytelling concepts ([viral-chaos-hook-library.md](viral-chaos-hook-library.md)). Reject hook patterns that require facts the image does not prove. Never invent product features, benefits, prices, discounts, specifications, or availability. Detail: [creative-intelligence-engines.md](creative-intelligence-engines.md).
+
+## V4 claim protection
+
+Analyze category, visible name, brand, packaging, visible features, intended use when reliably established, and presentation opportunities. Never invent product specifications, features, benefits, performance results, discounts, prices, savings, availability, Walmart inventory, customer reviews, or product claims. Only use information supported by the uploaded image or reliable available product information. If a price is not legible or supplied, do not mention a price. Do not fabricate Walmart stock status or imply generated scenes are authentic recorded Walmart footage. Do not suggest official Walmart endorsement.

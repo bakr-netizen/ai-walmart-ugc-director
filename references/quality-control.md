@@ -45,3 +45,7 @@ Honest limitations are reported, never hidden. A video with a known defect is ei
 ## V3 Strict Quality Control Engine (§3.5)
 
 Inspect the completed video in full before delivery and evaluate all ten criteria: (1) hook strength, (2) creator identity consistency, (3) product accuracy, (4) visual quality, (5) voiceover quality, (6) audio synchronization, (7) caption accuracy, (8) scene continuity, (9) editing quality, (10) CTA correctness. If quality is insufficient on any criterion, reject the affected output and correct it before delivery — regenerate only the failed scene or layer, then re-inspect. Never claim finished unless the MP4 exists, opens, plays, and passed. Detail: [quality-learning-engines.md](quality-learning-engines.md).
+
+## V4 integration
+
+The V3 ten-criteria inspection remains, and the Final Video Quality Gate ([v4-final-quality-gate.md](v4-final-quality-gate.md)) additionally inspects the actual assembled MP4 (A Hook, B Creator realism, C Product integrity, D Scene quality, E Audio quality, F Editing quality) with PASS / REPAIR / REGENERATE decisions. Never deliver known critical failures; never falsely report a pass.

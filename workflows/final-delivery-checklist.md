@@ -40,3 +40,12 @@ Never publish automatically, never schedule a post, and never claim delivery of 
 - [ ] Final MP4 exists, opens, and plays start to finish (checked, not assumed).
 - [ ] Production-history entry appended (§3.11) per [../references/production-history.md](../references/production-history.md).
 - [ ] Performance stats analyzed only if the user supplied them (§3.12); never requested as an approval step.
+
+## V4 Final Video Quality Gate
+
+- [ ] Actual assembled MP4 inspected (A Hook, B Creator realism, C Product integrity, D Scene quality, E Audio quality, F Editing quality).
+- [ ] Gate decision recorded: PASS (REPAIR/REGENERATE loops completed and complete MP4 reinspected).
+- [ ] No known critical visual, audio, identity, or product-integrity failures; pass never falsely reported.
+- [ ] Internal Hook concepts not displayed in the delivery.
+- [ ] Claim protection verified; ZIP-code CTA correct; 15s / 9:16 / 720p confirmed.
+- [ ] Production-history entry appended (hook, script, opening pattern, scene concept, camera approach, reactions, generation problems, successful techniques, QC findings).

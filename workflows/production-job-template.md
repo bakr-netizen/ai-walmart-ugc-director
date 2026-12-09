@@ -44,7 +44,9 @@ Copy this template for every production and fill it in as stages complete. It is
 - Must-show visible facts:
 - Off-limits claims:
 
-## Stage 4 — Three Creative Concepts (internal, automatic)
+## Stage 4 — Hook Intelligence: Five Internal Concepts (internal, automatic)
+
+Record the five concepts and 9-criterion evaluation here only — never display internal Hook concepts in the final delivery, and never ask the user to select. Selected concept + reasoning:
 
 - Production history checked (recent hooks/expressions/angles to avoid, §3.6):
 - Concept 1 (title / dual hook / angle / key visual):
@@ -142,3 +144,10 @@ Total duration: ~15s
 - Hook pattern family / opening line recorded:
 - Errors + successful improvements recorded:
 - Performance stats (only if user supplied, §3.12): views / avg watch time / retention / engagement / comments / takeaway (else: none — production unaffected)
+
+## Final Video Quality Gate (V4)
+
+- Decision (PASS / REPAIR / REGENERATE):
+- A Hook / B Creator realism / C Product integrity / D Scene quality / E Audio quality / F Editing quality findings:
+- Repairs/regenerations performed:
+- Reinspection of complete MP4 result:

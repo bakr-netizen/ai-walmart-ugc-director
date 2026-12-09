@@ -2,6 +2,25 @@
 
 All notable changes to the **ai-walmart-ugc-director** skill are documented here.
 
+## [4.0.0] — 2026-12-09
+
+### Added — V4 Professional Production Upgrade (V2 + V3 + V4)
+
+V4 upgrades V3 without rebuilding it. **Golden Rule: never remove, weaken, or break an existing V2 or V3 feature to implement a V4 improvement.** A complete V3 backup was created before modification. Two inputs only, four Creators with strict identity/voice locks, preserved settings (15s, 9:16, 720p, American English, raw smartphone UGC, handheld, Walmart environment, burned-in captions, ZIP-code CTA, final MP4), fixed product-presentation structure, Duck.ai + Muse browser workflow, no intermediate approvals, manual publishing.
+
+- **System 1 AI Hook Intelligence:** new `references/v4-hook-intelligence.md` (five internal concepts, 9-criterion evaluation, regenerate weak hooks within a retry budget, strongest feasible fallback, Visual/Spoken/Optional-Text synchronization; user never selects, concepts never displayed in final delivery) and `references/v4-hook-learning-library.md` (exactly 40 references in 8 categories A–H, each with visual mechanism, psychological trigger, curiosity mechanism, emotional reaction, storytelling structure, product relevance, execution requirements, AI generation difficulties). Supersedes V3's three-concepts step.
+- **System 2 Realism Director:** `references/v4-realism-director.md` — face/expression, body, hands, continuity inspection; per-scene correction preserving successful assets.
+- **System 3 Cinematic Camera Director:** `references/v4-camera-director.md` — 11 techniques, 7 rules, authentic smartphone behavior.
+- **System 4 Advanced Scene Director:** `references/v4-scene-director.md` — purpose/continuity/actions/presentation/reaction timing/camera/transitions/story; fixed presentation order.
+- **System 5 Advanced Audio Director:** `references/v4-audio-director.md` — voice identity, emotional delivery, sound design, synchronization.
+- **System 6 Advanced Product Interaction Director:** `references/v4-product-interaction.md` — strict preservation, interaction requirements, integrity never-list, B-roll fallback.
+- **System 7 Professional Editing Director:** `references/v4-professional-editing.md` — editing/captions/sound/visual requirements within preserved specs.
+- **System 8 Final Video Quality Gate:** `references/v4-final-quality-gate.md` — inspect the actual assembled MP4 (A–F), PASS / REPAIR / REGENERATE, failure loop, never deliver known critical failures, never falsely report a pass.
+- **Claim protection** strengthened in product analysis: never invent specs/features/benefits/results/discounts/prices/savings/availability/inventory/reviews/claims; price only if legible/supplied; no fabricated stock, authentic-footage implication, or Walmart endorsement suggestion.
+- **Workflow** restructured to the 15-stage autonomous pipeline; production memory preserved and extended with camera approaches, known generation problems, successful techniques, QC findings.
+- **Strict V4 scope:** only the eight systems; no Creative Diversity Engine, marketing automation, audience targeting, performance strategy, affiliate optimization, extra inputs/approvals, external APIs, or paid services. Existing optional V3 performance capability is preserved unexpanded.
+- All V3 files (libraries, engines, production history, compatibility checklist) remain and are linked from SKILL.md.
+
 ## [3.0.0] — 2026-12-09
 
 ### Added — V3 Upgrade: Intelligence, Creativity & Quality Enhancement

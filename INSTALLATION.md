@@ -32,7 +32,7 @@ Move or symlink the cloned `ai-walmart-ugc-director/` folder into the directory 
 Confirm all of these exist inside the skill folder:
 
 - `SKILL.md` (with `name: ai-walmart-ugc-director` in its YAML frontmatter)
-- `references/` with 17 guides (including the 40-hook viral chaos library, American UGC script library, V3 engine references, and production-history format)
+- `references/` with 26 guides (17 V2/V3 + 9 V4) (including the 40-hook viral chaos library, American UGC script library, V3 engine references, and production-history format)
 - `workflows/` with 4 files (including the V3 compatibility & testing checklist)
 - `assets/README.md` and `assets/production-history.md` (empty learning log template)
 
@@ -54,7 +54,7 @@ Send the agent ONLY TWO inputs — a creator name and one Walmart product image.
 
 > Creator: Linda [one Walmart product image]
 
-The agent runs automatic product intelligence and creator identity loading, generates a creative brief and three internal creative concepts, and selects the best itself — no intermediate approvals. It then produces the dual-hook script and storyboard, Duck.ai images, Muse video clips, voiceover and captions, editing and assembly, and the Strict Quality Control pass — and delivers the MP4 plus title, caption, hashtags, cover concept, and quality report, recording the production in history for learning. Publishing is manual.
+The agent runs automatic product intelligence and creator identity loading, generates five internal Hook concepts, evaluates them, and selects the strongest itself — no intermediate approvals. It then produces the dual-hook script and storyboard, Duck.ai images, Muse video clips, voiceover and captions, editing and assembly, and the Strict Quality Control pass — and delivers the MP4 plus title, caption, hashtags, cover concept, and quality report, recording the production in history for learning. Publishing is manual.
 
 ## Uploading this repository to GitHub yourself
 
@@ -74,3 +74,7 @@ git push -u origin main
 ```
 
 4. Refresh the repository page and confirm `SKILL.md`, `references/`, `workflows/`, and `assets/` are all present.
+
+## V4 note
+
+Version 4.0.0 adds eight production systems (Hook Intelligence with a 40-reference learning library, Realism, Camera, Scene, Audio, Product Interaction, Professional Editing, Final Video Quality Gate) on the preserved V2 + V3 foundation. No new tools, APIs, subscriptions, or user inputs are required: Duck.ai images + Muse video through the agent browser, two inputs only, manual publishing.

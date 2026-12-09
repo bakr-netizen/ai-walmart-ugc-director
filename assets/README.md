@@ -27,3 +27,5 @@ Do not store user product images or finished videos here; those belong in per-pr
 ## Production history
 
 `assets/production-history.md` is the persistent production log for the Anti-Repetition (§3.6), Learning & Improvement (§3.11), and Performance Intelligence (§3.12) engines. It ships as an empty template and accumulates one entry per production. Format: [../references/production-history.md](../references/production-history.md). Unlike creator reference images, it is text and is versioned with the skill.
+
+Production history live log: `production-history.md` in this folder (format spec: [../references/production-history.md](../references/production-history.md)). V4 records hooks, scripts, opening patterns, scene concepts, camera approaches, Creator reactions, known generation problems, successful techniques, and QC findings.

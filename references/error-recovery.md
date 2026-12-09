@@ -48,3 +48,7 @@ Never claim a video is finished unless the actual MP4 exists and has been checke
 ## V3 Smart Error Recovery Engine (§3.13)
 
 Automatically identify and repair production failures per affected layer, preserving successful assets: Duck.ai image failure → retry and improve the affected prompt; Muse video-generation failure → regenerate the affected clip; voiceover issue → regenerate the voiceover; caption issue → correct the affected captions; editing issue → repair the edit without unnecessarily rebuilding the entire video. Record failures and fixes in the job file and [production-history.md](production-history.md) for the Learning Engine (§3.11). Detail: [quality-learning-engines.md](quality-learning-engines.md).
+
+## V4 integration
+
+Recovery covers browser, image-generation, video-generation, voiceover, caption, editing, file-export, corrupted-output, identity-inconsistency, and product-distortion failures: identify the exact failure, retry the affected operation, preserve successful work, respect a reasonable retry limit, avoid repeating identical failed prompts, change approach when necessary, verify every recovered asset. Report unavailable tools honestly; never invent completed assets or claim an export that did not happen.

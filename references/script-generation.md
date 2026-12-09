@@ -1,4 +1,4 @@
-# Creative Brief, Three Concepts, and Script Generation
+# Creative Brief, Five Internal Hook Concepts, and Script Generation
 
 Stages 3–6 of the pipeline. Inputs: the automatic product brief ([product-analysis.md](product-analysis.md)) and the loaded creator identity ([creator-profiles.md](creator-profiles.md)). The user supplies none of this — never ask the user for a video concept, hook, voiceover script, target audience, or product benefits. All of it is generated automatically here; there are no intermediate approvals — the agent selects the best concept itself as autonomous creative director (§3.14).
 
@@ -6,13 +6,13 @@ Stages 3–6 of the pipeline. Inputs: the automatic product brief ([product-anal
 
 Generate the brief from the product analysis and creator profile: potential target customers, chosen selling angle, tone matched to the creator, must-show visible product facts, visual opportunities to exploit, and claims that are off-limits (anything not in the product brief).
 
-## Stage 4 — Three Creative Concepts (automatic)
+## Stage 4 — Hook Intelligence: Five Internal Concepts (automatic)
 
 Generate exactly three distinct concepts from the creative brief. Each concept is short: a working title, the hook (first-frame visual + first spoken line), the angle/story thread, and the key visual moment. The three must genuinely differ (e.g. discovery, demonstration, problem/solution) — not one idea reworded three times. Every concept obeys the truth rules: no invented price, discount, or specification.
 
 ## Stage 5 — Agent selects the best concept (no intermediate approval)
 
-Evaluate the three concepts against the product-to-hook match (§3.7), dual-hook strength (§3.8), creator fit, and production history (anti-repetition, §3.6), then select the best yourself and record the choice and reasoning in the job file. Never ask the user to choose, write, or fix a concept — if none fits, generate three fresh ones automatically.
+Generate five genuinely different Hook concepts internally per [v4-hook-intelligence.md](v4-hook-intelligence.md), evaluate each on the 9 criteria (scroll-stopping power, surprise, curiosity, emotional impact, visual strength, product connection, creator personality, realism, originality) plus product-to-hook match, hook synchronization, and production history (anti-repetition), then select the strongest yourself and record the choice and reasoning in the internal job file only. Never ask the user to choose, write, or fix a concept, and never display internal concepts in the final delivery — if all five are weak, regenerate within the retry budget.
 
 ## Stage 6 — Voiceover script (for the agent-selected concept)
 
@@ -59,7 +59,7 @@ Selling angle:
 Tone / creator fit:
 Must-show visible facts:
 
-THREE CREATIVE CONCEPTS (automatic)
+FIVE INTERNAL HOOK CONCEPTS (automatic, internal only)
 Concept 1 (title / hook / angle / key visual):
 Concept 2:
 Concept 3:

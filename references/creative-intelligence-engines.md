@@ -78,7 +78,7 @@ Improve product presentation while preserving the existing V2 production structu
 The agent acts as an autonomous creative director throughout production. It must:
 
 - Analyze the product.
-- Develop creative concepts (three internally, per the preserved workflow).
+- Develop creative concepts (five internal Hook concepts in V4, per [v4-hook-intelligence.md](v4-hook-intelligence.md)).
 - Select the most appropriate hook — and the best concept — itself.
 - Generate original scripts.
 - Direct scenes.

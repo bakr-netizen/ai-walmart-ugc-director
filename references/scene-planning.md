@@ -48,3 +48,7 @@ This plan is the contract for image generation, video generation, voiceover timi
 ## V3 scene consistency (§3.4) and presentation (§3.9)
 
 Storyboard for continuity from the start: creator facial identity, hair/appearance, product identity/packaging, outfit consistency within connected scenes, Walmart environment, lighting and visual continuity, and camera continuity. Strict Creator Identity Lock and Product Identity Lock remain active. Plan the dual-hook opening explicitly (§3.8) and product presentation beats (§3.9): hero framing, visible-detail close-ups, label side to camera, no unsupported claims. Mark the intended voice emotion per scene for the Voice Personality Engine (§3.3). Detail: [creative-intelligence-engines.md](creative-intelligence-engines.md).
+
+## V4 integration
+
+Scene planning is directed by the Advanced Scene Director ([v4-scene-director.md](v4-scene-director.md)) with camera choices from the Cinematic Camera Director ([v4-camera-director.md](v4-camera-director.md)): every scene contributes to Hook, product presentation, or CTA; fixed presentation order preserved; reaction timing, transitions, and story progression planned explicitly.
