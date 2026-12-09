@@ -1,17 +1,17 @@
 # Complete Production Workflow
 
-The end-to-end runbook. **Only two user inputs: creator name + one Walmart product image.** One finished UGC video + social package out. Everything else is automatic — extracted from the image, retrieved from existing creator configuration, or generated. The user's only other interaction is selecting one of three generated creative concepts.
+The end-to-end runbook. **Only two user inputs: creator name + one Walmart product image.** One finished UGC video + social package out. Everything else is automatic — extracted from the image, retrieved from existing creator configuration, or generated. No manual prompt writing, script writing, scene planning, or intermediate approvals: the agent is the autonomous creative director (§3.14).
 
 ```
 Creator Name + Product Image
 → Product Analysis
 → Creator Identity Loading
 → Creative Brief
-→ Three Creative Concepts
-→ User selects concept
+→ Three Creative Concepts (internal)
+→ Agent selects the best concept (no intermediate approval)
 → Voiceover and Storyboard
-→ Image Generation
-→ Omni Flash Video Generation
+→ Image Generation (Duck.ai)
+→ Muse Video Generation
 → Voiceover and Captions
 → Editing and Assembly
 → Quality Inspector
@@ -35,43 +35,43 @@ Retrieve the named creator's existing Character Sheet and Creator Identity confi
 
 ## Stage 3 — Creative Brief (automatic)
 
-Generate from the product brief + creator profile per [../references/script-generation.md](../references/script-generation.md): target customers, selling angle, tone, must-show facts, off-limits claims.
+Generate from the product brief + creator profile + production history per [../references/script-generation.md](../references/script-generation.md) and [../references/production-history.md](../references/production-history.md): target customers, selling angle, tone, must-show facts, off-limits claims, recent hooks/expressions to avoid (anti-repetition §3.6).
 
 ## Stage 4 — Three Creative Concepts (automatic)
 
-Generate exactly three distinct concepts (title, hook, angle, key visual) per [../references/script-generation.md](../references/script-generation.md).
+Generate exactly three distinct internal concepts (title, dual hook, angle, key visual) per [../references/script-generation.md](../references/script-generation.md), matched to the product (§3.7) and informed by the hook/script libraries (§3.1, §3.2) as inspiration, never templates.
 
-## Stage 5 — User selects concept
+## Stage 5 — Agent selects the best concept (no intermediate approval)
 
-Present the three concepts briefly; record the user's selection in the job file. If none fits, generate three fresh concepts automatically.
+Select the strongest concept yourself (§3.14) by product-to-hook match, dual-hook strength, creator fit, and anti-repetition history; record the choice and reasoning in the job file. If none fits, generate three fresh concepts automatically. Never ask the user to choose.
 
 ## Stage 6 — Voiceover and Storyboard
 
-Write the voiceover script for the selected concept ([../references/script-generation.md](../references/script-generation.md): visual hook, audio hook ≤1.5s, ZIP-code CTA, ~35–45 spoken words) and storyboard it scene by scene ([../references/scene-planning.md](../references/scene-planning.md): ~15s total, creator vs. B-roll, handheld camera moves, transitions, voiceover sync).
+Write the original voiceover script for the agent-selected concept ([../references/script-generation.md](../references/script-generation.md): synchronized dual hook ≤1.5s, natural American English, ZIP-code CTA, ~35–45 spoken words) and storyboard it scene by scene ([../references/scene-planning.md](../references/scene-planning.md): ~15s total, scene consistency §3.4, product presentation §3.9, emotion per scene §3.3, creator vs. B-roll, handheld camera moves, transitions, voiceover sync).
 
 ## Stage 7 — Image Generation (Duck.ai)
 
 Follow [../references/duck-ai-image-generation.md](../references/duck-ai-image-generation.md): one inspected scene reference still per storyboard scene, product and identity preserved, no invented text or price signs.
 
-## Stage 8 — Omni Flash Video Generation
+## Stage 8 — Muse Video Generation
 
-Follow [../references/omni-flash-video-generation.md](../references/omni-flash-video-generation.md): one inspected clip per storyboard scene from the approved stills, handheld UGC camera movement, no morphing.
+Follow [../references/muse-video-generation.md](../references/muse-video-generation.md): one inspected clip per storyboard scene from the approved stills, handheld UGC camera movement, no morphing.
 
 ## Stage 9 — Voiceover and Captions
 
-Voiceover per [../references/voiceover-system.md](../references/voiceover-system.md) (creator voice profile, exact script text), then burned-in captions per [../references/captions-and-editing.md](../references/captions-and-editing.md) (accurate, synchronized, readable, safe-zone).
+Voiceover per [../references/voiceover-system.md](../references/voiceover-system.md) (creator voice identity, emotion adapted per scene §3.3, exact script text), then burned-in captions per [../references/captions-and-editing.md](../references/captions-and-editing.md) (accurate, synchronized, readable, safe-zone).
 
 ## Stage 10 — Editing and Assembly
 
-Assemble clips + voiceover + captions + optional subtle SFX + transitions. Export MP4, 9:16, 720p, ~15s.
+Standard editing enhancement (§3.10): assemble clips + voiceover + captions + appropriate SFX + natural ambience + natural transitions, fast-paced. Export MP4, 9:16, 720p, ~15s.
 
 ## Stage 11 — Quality Inspector
 
-Run the full checklist in [../references/quality-control.md](../references/quality-control.md). Regenerate only failed scenes/layers. Write the quality inspector report.
+Strict Quality Control Engine (§3.5): inspect the completed video on all ten criteria per [../references/quality-control.md](../references/quality-control.md) and [../references/quality-learning-engines.md](../references/quality-learning-engines.md). Reject and correct insufficient output; regenerate only failed scenes/layers (§3.13). Write the quality inspector report.
 
 ## Stage 12 — Final Video Delivery
 
-Deliver per [final-delivery-checklist.md](final-delivery-checklist.md): MP4, title, caption, hashtags, cover concept, quality report. Never publish automatically.
+Deliver per [final-delivery-checklist.md](final-delivery-checklist.md): MP4, title, caption, hashtags, cover concept, quality report. Never publish automatically. Then append the production-history entry (§3.11) to `assets/production-history.md` per [../references/production-history.md](../references/production-history.md); if the user later supplies performance stats, analyze and record them (§3.12) — absent stats, nothing changes.
 
 ## Throughout
 
@@ -79,3 +79,9 @@ Deliver per [final-delivery-checklist.md](final-delivery-checklist.md): MP4, tit
 - Browser-first, no APIs required: [../references/browser-automation.md](../references/browser-automation.md).
 - Failures recovered per stage: [../references/error-recovery.md](../references/error-recovery.md).
 - Every decision, file, failure, and fix recorded in the job file.
+
+## V3 rules throughout
+
+- **Golden Rule:** never remove, weaken, or break an existing V2 feature to implement a V3 improvement. The preserved V2 pipeline above remains fully operational, including Duck.ai image generation and Muse video generation.
+- All 14 V3 systems (§3.1–§3.14) apply; index in [../SKILL.md](../SKILL.md), detail in [../references/creative-intelligence-engines.md](../references/creative-intelligence-engines.md) and [../references/quality-learning-engines.md](../references/quality-learning-engines.md).
+- Verify with [v3-compatibility-testing.md](v3-compatibility-testing.md). Anything beyond V3 scope is reserved for V4.

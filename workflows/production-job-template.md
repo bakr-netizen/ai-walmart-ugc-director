@@ -2,7 +2,7 @@
 
 Copy this template for every production and fill it in as stages complete. It is the single record of inputs, decisions, files, failures, and fixes.
 
-**User inputs: ONLY TWO — creator name + one Walmart product image.** Every other field below is automatic (extracted from the image, retrieved from creator configuration, or generated), except the user's concept selection. Never ask the user to fill in product, audience, concept, hook, script, or scene fields.
+**User inputs: ONLY TWO — creator name + one Walmart product image.** Every other field below is automatic (extracted from the image, retrieved from creator configuration, or generated). No intermediate approvals. Never ask the user to fill in product, audience, concept, hook, script, or scene fields.
 
 ---
 
@@ -44,15 +44,17 @@ Copy this template for every production and fill it in as stages complete. It is
 - Must-show visible facts:
 - Off-limits claims:
 
-## Stage 4 — Three Creative Concepts (automatic)
+## Stage 4 — Three Creative Concepts (internal, automatic)
 
-- Concept 1 (title / hook / angle / key visual):
+- Production history checked (recent hooks/expressions/angles to avoid, §3.6):
+- Concept 1 (title / dual hook / angle / key visual):
 - Concept 2:
 - Concept 3:
 
-## Stage 5 — User selects concept
+## Stage 5 — Agent selects the best concept (no intermediate approval)
 
-- Selected concept (user's only creative input):
+- Selected concept (agent decision, §3.14):
+- Selection reasoning (product-to-hook match §3.7 / dual hook §3.8 / creator fit / anti-repetition):
 
 ## Stage 6 — Voiceover and Storyboard (automatic)
 
@@ -83,7 +85,7 @@ Total duration: ~15s
 | 4 | scene-04.png | | | |
 | 5 | scene-05.png | | | |
 
-## Stage 8 — Video clips (Omni Flash)
+## Stage 8 — Video clips (Muse video generation)
 
 | Scene | File | Duration | Inspected | Retries | Notes |
 |---|---|---|---|---|---|
@@ -96,7 +98,8 @@ Total duration: ~15s
 ## Stage 9 — Voiceover and Captions
 
 - Tool used:
-- Voice profile / preset:
+- Voice profile / preset (creator voice identity, §3.3):
+- Emotion per scene (excitement/surprise/curiosity/humor/confidence/reactions):
 - File:
 - Duration:
 - Matches script verbatim: yes/no
@@ -108,15 +111,19 @@ Total duration: ~15s
 - Export file:
 - Format check (MP4 / 9:16 / 720p / ~15s):
 
-## Stage 11 — Quality Inspector
+## Stage 11 — Quality Inspector (Strict Quality Control Engine, §3.5)
 
-- Identity check:
-- Product fidelity check:
-- Claims check:
-- Voiceover / captions check:
-- Hook / CTA check:
-- Technical check (no black frames/artifacts):
-- Scenes regenerated (which, why):
+- Hook strength:
+- Creator identity consistency:
+- Product accuracy:
+- Visual quality:
+- Voiceover quality:
+- Audio synchronization:
+- Caption accuracy:
+- Scene continuity:
+- Editing quality:
+- CTA correctness:
+- Rejected/corrected output (which layer, why, fix §3.13):
 - Known limitations:
 
 ## Stage 12 — Final Video Delivery
@@ -128,3 +135,10 @@ Total duration: ~15s
 - Cover concept:
 - Quality inspector report attached: yes/no
 - Published: NO — manual only
+
+## Stage 13 — Production history (learning, §3.11)
+
+- Entry appended to `assets/production-history.md`: yes/no
+- Hook pattern family / opening line recorded:
+- Errors + successful improvements recorded:
+- Performance stats (only if user supplied, §3.12): views / avg watch time / retention / engagement / comments / takeaway (else: none — production unaffected)

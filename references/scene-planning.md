@@ -1,6 +1,6 @@
 # Storyboard / Scene Planning
 
-Stage 6 of the pipeline (Voiceover and Storyboard), alongside the script in [script-generation.md](script-generation.md). Input: product brief, loaded creator identity, the user-selected concept, and its voiceover script. Scene descriptions are generated automatically — never ask the user for them. Output: a scene-by-scene storyboard totaling ~15 seconds, ready for image generation and Omni Flash video generation.
+Stage 6 of the pipeline (Voiceover and Storyboard), alongside the script in [script-generation.md](script-generation.md). Input: product brief, loaded creator identity, the agent-selected concept, and its voiceover script. Scene descriptions are generated automatically — never ask the user for them. Output: a scene-by-scene storyboard totaling ~15 seconds, ready for image generation and Muse video generation.
 
 ## Decide for every scene
 
@@ -29,7 +29,7 @@ The creator appears selectively. B-roll carries product detail; the creator carr
 - Walmart-style retail environment: aisles, shelves, endcaps, carts — generic retail surroundings, no invented signage text, no invented price signs.
 - One product, exactly as analyzed. No duplicates, no variants, no redesigned packaging.
 - Clothing follows the creator's clothing rules and may vary per production within them; identity (face, skin tone, hair, hand appearance) never does. Creator appearances follow her visibility settings.
-- Every scene must be generatable as one still reference image ([duck-ai-image-generation.md](duck-ai-image-generation.md)) and one short clip ([omni-flash-video-generation.md](omni-flash-video-generation.md)). If a scene needs complex multi-step action, split it.
+- Every scene must be generatable as one still reference image ([duck-ai-image-generation.md](duck-ai-image-generation.md)) and one short clip ([muse-video-generation.md](muse-video-generation.md)). If a scene needs complex multi-step action, split it.
 - Movement comes from the camera, not from the product morphing or transforming.
 
 ## Output format
@@ -44,3 +44,7 @@ Scene 2 | 2.0–5.0s | b-roll  | visual: ... | camera: ... | transition: cut | V
 ```
 
 This plan is the contract for image generation, video generation, voiceover timing, and QC. Deviations are recorded in the job file, not improvised silently.
+
+## V3 scene consistency (§3.4) and presentation (§3.9)
+
+Storyboard for continuity from the start: creator facial identity, hair/appearance, product identity/packaging, outfit consistency within connected scenes, Walmart environment, lighting and visual continuity, and camera continuity. Strict Creator Identity Lock and Product Identity Lock remain active. Plan the dual-hook opening explicitly (§3.8) and product presentation beats (§3.9): hero framing, visible-detail close-ups, label side to camera, no unsupported claims. Mark the intended voice emotion per scene for the Voice Personality Engine (§3.3). Detail: [creative-intelligence-engines.md](creative-intelligence-engines.md).

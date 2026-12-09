@@ -1,10 +1,12 @@
-# AI Walmart UGC Director
+# AI Walmart UGC Director — V3
 
-An autonomous Agent Skill that turns **only two user inputs — a creator name + one Walmart product image** — into one complete, ready-to-post UGC video: creative brief, three concepts, script, storyboard, scene images, video clips, voiceover, captions, and edit included.
+An autonomous Agent Skill (AI Walmart UGC Studio V3) that turns **only two user inputs — a creator name + one Walmart product image** — into one complete, ready-to-post UGC video: creative brief, three internal concepts, viral chaos dual hook, original script, storyboard, scene images, video clips, voiceover, captions, edit, strict quality control, and production-history learning included.
+
+V3 is an intelligence, creativity, and quality upgrade on the preserved V2 core — not a replacement. **Golden Rule: never remove, weaken, or break an existing V2 feature to implement a V3 improvement.** V2 Core + V3 Intelligence Upgrade = AI Walmart UGC Studio V3.
 
 > **ONE CREATOR NAME + ONE PRODUCT IMAGE = ONE COMPLETE UGC VIDEO.**
 
-The two-input requirement is mandatory. The user is never asked for the product name, price, category, description, target audience, benefits, video concept, hook, voiceover script, or scene descriptions — all of it is automatically extracted from the image, retrieved from existing creator configuration, or generated. The user's only other interaction is selecting one of three generated creative concepts. Publishing is always manual.
+The two-input requirement is mandatory. The user is never asked for the product name, price, category, description, target audience, benefits, video concept, hook, voiceover script, or scene descriptions — all of it is automatically extracted from the image, retrieved from existing creator configuration, or generated. There are no intermediate approvals: no manual prompt writing, script writing, or scene planning — the agent is the autonomous creative director. Publishing is always manual.
 
 ## What it does
 
@@ -13,15 +15,15 @@ Given only a creator name and a product image, the skill directs the agent to:
 1. Run automatic product intelligence on the image: identify the product, read the visible name, detect the displayed price, analyze the category, identify visible features, determine potential target customers, extract selling angles, and identify visual opportunities (no invented prices or claims; ask only for genuinely missing price/identity info).
 2. Load the named creator's existing Character Sheet and Creator Identity configuration (Identity Lock: STRICT; never substitute another creator — if she does not exist, her Character Sheet must first be created).
 3. Generate a creative brief automatically.
-4. Generate three creative concepts automatically.
-5. Let the user select one concept — their only creative input.
-6. Write the voiceover script (hook in the first 1.5 seconds, ZIP-code comment CTA) and storyboard ~15 seconds of scenes.
+4. Generate three creative concepts internally and select the best itself (no intermediate approval).
+5. Match a viral chaos dual hook to the product and write an original American UGC script (hook inside 1.5 seconds, natural ZIP-code CTA).
+6. Storyboard ~15 seconds of scenes with scene consistency planned in.
 7. Generate scene reference images on Duck.ai in the agent's own browser.
-8. Generate video clips with Omni Flash in the agent's own browser, handheld smartphone UGC style.
-9. Generate the creator voiceover and burn in synchronized captions.
-10. Edit and assemble everything into one MP4 (9:16, 720p, ~15 seconds).
-11. Run the Quality Inspector and regenerate only any failed scene.
-12. Deliver the MP4 with a title, social caption, hashtags, cover concept, and quality report.
+8. Generate video clips with Muse video generation in the agent's own browser, handheld smartphone UGC style.
+9. Generate the creator voiceover (voice personality, emotion per scene) and burn in synchronized captions.
+10. Edit and assemble everything into one MP4 (9:16, 720p, ~15 seconds, fast-paced, natural transitions/SFX/ambience).
+11. Run the Strict Quality Control Engine (ten criteria); reject and correct insufficient output, regenerating only failed layers.
+12. Deliver the MP4 with a title, social caption, hashtags, cover concept, and quality report — then record the production in history for anti-repetition and learning.
 
 ## Supported creators
 
@@ -39,7 +41,7 @@ Each creator has a separate identity: consistent face and appearance, skin tone,
 1. **Creator Name:** Jessica, Karen, Patricia, or Linda.
 2. **One Walmart Product Image.**
 
-The user must NOT be asked to manually provide: product name, product price, product category, product description, target audience, product benefits, video concept, hook, voiceover script, or scene descriptions. All other information is automatically extracted, retrieved from existing configuration, or requested only when genuinely unavailable (e.g. an unreliable price or product identity). The user also selects one of the three generated creative concepts.
+The user must NOT be asked to manually provide: product name, product price, product category, product description, target audience, product benefits, video concept, hook, voiceover script, or scene descriptions. All other information is automatically extracted, retrieved from existing configuration, or requested only when genuinely unavailable (e.g. an unreliable price or product identity). There are no intermediate approvals; the agent selects concepts and hooks itself.
 
 ## Example
 
@@ -47,7 +49,7 @@ USER INPUT:
 Creator: Linda + [product image]
 
 EXPECTED RESULT:
-Three creative concepts to choose from, then a complete 15-second Walmart UGC video and social media package.
+A complete 15-second Walmart UGC video and social media package, produced autonomously with no intermediate approvals.
 
 ## Production workflow
 
@@ -56,15 +58,16 @@ Creator Name + Product Image
 → Product Analysis
 → Creator Identity Loading
 → Creative Brief
-→ Three Creative Concepts
-→ User selects concept
+→ Three Creative Concepts (internal)
+→ Agent selects the best concept (no intermediate approval)
 → Voiceover and Storyboard
-→ Image Generation
-→ Omni Flash Video Generation
+→ Image Generation (Duck.ai)
+→ Muse Video Generation
 → Voiceover and Captions
 → Editing and Assembly
-→ Quality Inspector
+→ Quality Inspector (Strict Quality Control Engine)
 → Final Video Delivery
+→ Production History entry (learning)
 ```
 
 ## Output specifications
@@ -89,14 +92,14 @@ Send your agent only a creator name and one product image, for example:
 
 > Creator: Linda [product image attached]
 
-The agent loads [SKILL.md](SKILL.md), runs product analysis and creator loading automatically, presents three creative concepts for you to select from, then produces and returns the finished MP4 and social package.
+The agent loads [SKILL.md](SKILL.md), runs product analysis and creator loading automatically, develops and selects concepts itself, then produces and returns the finished MP4 and social package — no intermediate approvals.
 
 ## Browser automation architecture
 
 The skill is browser-first and requires no API connections in this version. The agent uses its own browser and the tools already configured in its environment:
 
 - **Duck.ai** (duck.ai) for scene reference image generation.
-- **Omni Flash** (the tool already configured in the agent's browser) for video clip generation.
+- **Muse video generation** (the Muse video tool already configured in the agent's browser) for video clip generation.
 - The best **voice generation tool** available in the agent environment.
 - The available **video editing/rendering tool** for assembly and export.
 
@@ -110,9 +113,9 @@ ai-walmart-ugc-director/
 ├── README.md
 ├── INSTALLATION.md
 ├── CHANGELOG.md
-├── references/               # per-stage operational guides
-├── workflows/                # runbook, job template, delivery checklist
-└── assets/                   # creator master references live here
+├── references/               # per-stage guides, hook/script libraries, V3 engines
+├── workflows/                # runbook, job template, delivery + V3 testing checklists
+└── assets/                   # creator master references + production-history log
 ```
 
 ## Rules that never bend
@@ -124,3 +127,7 @@ ai-walmart-ugc-director/
 - Always end with a ZIP-code comment CTA; no generic follow/like CTAs.
 - Never claim a video is finished unless the MP4 exists and passed the Quality Inspector.
 - Never publish automatically.
+
+## V3 intelligence systems
+
+Fourteen systems (§3.1–§3.14) upgrade creativity, consistency, quality, and learning on the preserved V2 core: Viral Chaos Hook Intelligence (40-hook library, inspiration not templates), American UGC Script Intelligence, Voice Personality Engine, Scene Consistency Engine, Strict Quality Control Engine (ten criteria, reject-and-correct), Anti-Repetition Engine, Product-to-Hook Matching, Dual Hook Synchronization, Product Presentation Intelligence, Standard Editing Enhancement, Learning & Improvement Engine (persistent production history; reference-based learning, not fine-tuning), Performance Intelligence (optional, only with user-supplied stats), Smart Error Recovery, and Autonomous Creative Director. Full index in [SKILL.md](SKILL.md); verification in [workflows/v3-compatibility-testing.md](workflows/v3-compatibility-testing.md). Anything beyond V3 scope is reserved for V4.

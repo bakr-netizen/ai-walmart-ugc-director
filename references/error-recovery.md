@@ -9,7 +9,7 @@ Robust per-stage recovery. The principle: **fix the failed unit, never restart t
 - If identity keeps drifting, strengthen the reference set (add angle/expression references) before retrying again.
 - After repeated failures on one scene, simplify that scene in the plan (e.g., B-roll instead of creator close-up), record the change in the job file, and continue.
 
-## Video generation fails (Omni Flash)
+## Video generation fails (Muse video generation)
 
 - Retry the failed scene only, with an improved motion prompt: less movement, camera-led motion, clearer action.
 - If the clip morphs the product or face, reduce requested motion further — a near-static handheld clip beats a distorted one.
@@ -39,8 +39,12 @@ Robust per-stage recovery. The principle: **fix the failed unit, never restart t
 - If the price or product identity cannot be reliably determined from the image, ask ONLY for that missing information. Never invent a price or product specifications.
 - Other unreadable product details are not a blocker: proceed with generic description and no price, per [product-analysis.md](product-analysis.md).
 - If the named creator does not exist (no Character Sheet / Creator Identity configuration), explain that the Character Sheet must first be created before production can start. Never substitute another creator.
-- The concept selection (stage 5) is the user's only creative input; if no concept is selected yet, present the three generated concepts — do not write the script around an unselected concept.
+- Concept selection (stage 5) is the agent's own decision as autonomous creative director (§3.14); there are no intermediate approvals. If no concept fits, generate three fresh ones automatically — never ask the user to choose.
 
 ## Honesty rule
 
 Never claim a video is finished unless the actual MP4 exists and has been checked by the Quality Inspector ([quality-control.md](quality-control.md)). Partial results are reported as partial, with the exact stage that failed and what was tried.
+
+## V3 Smart Error Recovery Engine (§3.13)
+
+Automatically identify and repair production failures per affected layer, preserving successful assets: Duck.ai image failure → retry and improve the affected prompt; Muse video-generation failure → regenerate the affected clip; voiceover issue → regenerate the voiceover; caption issue → correct the affected captions; editing issue → repair the edit without unnecessarily rebuilding the entire video. Record failures and fixes in the job file and [production-history.md](production-history.md) for the Learning Engine (§3.11). Detail: [quality-learning-engines.md](quality-learning-engines.md).

@@ -1,10 +1,10 @@
-# Omni Flash Video Generation
+# Muse Video Generation
 
-Stage 8 of the pipeline. Generate one video clip per storyboard scene, using the **Omni Flash** tool already configured in the agent's own browser, from the approved scene reference images and the storyboard ([scene-planning.md](scene-planning.md)).
+Stage 8 of the pipeline. Generate one video clip per storyboard scene, using the **Muse video generation** tool already configured in the agent's own browser, from the approved scene reference images and the storyboard ([scene-planning.md](scene-planning.md)).
 
 ## Procedure
 
-1. Open the configured Omni Flash tool in your browser. Use it as already configured; do not invent URLs, endpoints, or capabilities for it.
+1. Open the configured Muse video tool in your browser. Use it as already configured; do not invent URLs, endpoints, or capabilities for it.
 2. For each scene in the plan ([scene-planning.md](scene-planning.md)):
    - Upload the approved scene reference image from [duck-ai-image-generation.md](duck-ai-image-generation.md).
    - Prompt for the planned action and **handheld smartphone UGC camera movement**: slight natural shake, push-in, tilt, or pan exactly as planned.
@@ -35,3 +35,7 @@ Stage 8 of the pipeline. Generate one video clip per storyboard scene, using the
 - [ ] No artifacts: warped hands, extra fingers on the product, flickering labels, morphing faces.
 
 A failed clip is regenerated for that scene only, with an improved prompt. Never restart the whole production for one scene. See [error-recovery.md](error-recovery.md).
+
+## V3 consistency (§3.4) and recovery (§3.13)
+
+Clips must preserve scene continuity — creator facial identity, hair/appearance, product identity/packaging, outfit within connected scenes, Walmart environment, lighting, and handheld camera continuity — under Strict Creator Identity Lock and Product Identity Lock. A Muse video-generation failure means regenerating the affected clip only, preserving successful clips. Detail: [creative-intelligence-engines.md](creative-intelligence-engines.md), [quality-learning-engines.md](quality-learning-engines.md).

@@ -3,11 +3,11 @@
 ## What you need
 
 - An AI agent that loads Agent Skills (a folder containing `SKILL.md` with YAML frontmatter).
-- The agent's own browser, able to open **duck.ai**, with the **Omni Flash** video tool already configured in it.
+- The agent's own browser, able to open **duck.ai**, with the **Muse video generation** tool already configured in it.
 - A voice generation tool available in the agent environment (any female American-English creator-style voice).
 - A video editing/rendering tool available in the agent environment (anything that can assemble clips, mix voiceover, burn captions, and export MP4 9:16 720p).
 
-No API keys are required by this version of the skill. Duck.ai and Omni Flash are used through the agent's browser.
+No API keys are required by this version of the skill. Duck.ai and Muse video generation are used through the agent's browser.
 
 ## Install from GitHub
 
@@ -32,9 +32,9 @@ Move or symlink the cloned `ai-walmart-ugc-director/` folder into the directory 
 Confirm all of these exist inside the skill folder:
 
 - `SKILL.md` (with `name: ai-walmart-ugc-director` in its YAML frontmatter)
-- `references/` with 12 guides
-- `workflows/` with 3 files
-- `assets/README.md`
+- `references/` with 17 guides (including the 40-hook viral chaos library, American UGC script library, V3 engine references, and production-history format)
+- `workflows/` with 4 files (including the V3 compatibility & testing checklist)
+- `assets/README.md` and `assets/production-history.md` (empty learning log template)
 
 Then ask your agent to list or describe the skill. It should recognize **ai-walmart-ugc-director** and its trigger: only two inputs — a creator name (Jessica, Karen, Patricia, or Linda) plus one Walmart product image.
 
@@ -54,7 +54,7 @@ Send the agent ONLY TWO inputs — a creator name and one Walmart product image.
 
 > Creator: Linda [one Walmart product image]
 
-The agent runs automatic product intelligence and creator identity loading, generates a creative brief and three creative concepts, and asks you to select one concept. It then produces the voiceover and storyboard, Duck.ai images, Omni Flash clips, voiceover and captions, editing and assembly, and Quality Inspector pass — and delivers the MP4 plus title, caption, hashtags, cover concept, and quality report. Publishing is manual.
+The agent runs automatic product intelligence and creator identity loading, generates a creative brief and three internal creative concepts, and selects the best itself — no intermediate approvals. It then produces the dual-hook script and storyboard, Duck.ai images, Muse video clips, voiceover and captions, editing and assembly, and the Strict Quality Control pass — and delivers the MP4 plus title, caption, hashtags, cover concept, and quality report, recording the production in history for learning. Publishing is manual.
 
 ## Uploading this repository to GitHub yourself
 

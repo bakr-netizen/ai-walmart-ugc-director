@@ -35,7 +35,7 @@ Also record brand (only when visible), packaging and colors, label layout, and a
 
 ## Fidelity notes for generation stages
 
-Record, for [duck-ai-image-generation.md](duck-ai-image-generation.md) and [omni-flash-video-generation.md](omni-flash-video-generation.md):
+Record, for [duck-ai-image-generation.md](duck-ai-image-generation.md) and [muse-video-generation.md](muse-video-generation.md):
 
 - Exact product shape and proportions.
 - Exact colors of product and packaging.
@@ -64,3 +64,7 @@ Missing info requested from user (only if price/identity unreliable, else: none)
 ```
 
 Every creative brief, concept, script line, scene prompt, caption, and delivery text is checked against this brief. Anything not in the brief does not get claimed.
+
+## V3 Product-to-Hook Matching (§3.7)
+
+The product brief feeds hook selection: match the product's real characteristics and intended use to suitable hooks and storytelling concepts ([viral-chaos-hook-library.md](viral-chaos-hook-library.md)). Reject hook patterns that require facts the image does not prove. Never invent product features, benefits, prices, discounts, specifications, or availability. Detail: [creative-intelligence-engines.md](creative-intelligence-engines.md).

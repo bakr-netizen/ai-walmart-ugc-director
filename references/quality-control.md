@@ -19,7 +19,7 @@ Watch the full video and verify every item:
 
 ## Fix loop
 
-- If a scene fails, regenerate or correct **only that scene** whenever possible: new still ([duck-ai-image-generation.md](duck-ai-image-generation.md)), new clip ([omni-flash-video-generation.md](omni-flash-video-generation.md)), re-edit that segment, re-check.
+- If a scene fails, regenerate or correct **only that scene** whenever possible: new still ([duck-ai-image-generation.md](duck-ai-image-generation.md)), new clip ([muse-video-generation.md](muse-video-generation.md)), re-edit that segment, re-check.
 - If voiceover or captions fail, regenerate that layer only.
 - Re-run the full checklist after any fix; a fix must not break sync or duration.
 - Record every failure and fix in the production job file.
@@ -41,3 +41,7 @@ Known limitations (honest, or "none"):
 ```
 
 Honest limitations are reported, never hidden. A video with a known defect is either fixed or delivered with the defect stated plainly.
+
+## V3 Strict Quality Control Engine (§3.5)
+
+Inspect the completed video in full before delivery and evaluate all ten criteria: (1) hook strength, (2) creator identity consistency, (3) product accuracy, (4) visual quality, (5) voiceover quality, (6) audio synchronization, (7) caption accuracy, (8) scene continuity, (9) editing quality, (10) CTA correctness. If quality is insufficient on any criterion, reject the affected output and correct it before delivery — regenerate only the failed scene or layer, then re-inspect. Never claim finished unless the MP4 exists, opens, plays, and passed. Detail: [quality-learning-engines.md](quality-learning-engines.md).

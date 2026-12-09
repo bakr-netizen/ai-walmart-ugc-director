@@ -34,3 +34,7 @@ If the environment's voice tool supports saved voices or voice references, save 
 ## Failure handling
 
 If voice generation fails, use another available voice tool if one is configured. If none is available, report the limitation plainly in the delivery report — never deliver a silent video while claiming it has voiceover. See [error-recovery.md](error-recovery.md).
+
+## V3 Voice Personality Engine (§3.3)
+
+Each creator keeps an independent, recognizable voice identity across productions. Adapt emotional delivery to each scene — excitement, surprise, curiosity, humor, confidence, natural conversational reactions — without changing the voice identity itself. The same emotion is played differently by Jessica, Karen, Patricia, and Linda. A take that sounds like a different person, or flat for its beat, is regenerated (§3.13). Detail: [creative-intelligence-engines.md](creative-intelligence-engines.md).

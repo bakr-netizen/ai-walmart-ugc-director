@@ -37,3 +37,7 @@ Assemble in scene-plan order ([scene-planning.md](scene-planning.md)):
 - File plays start to finish without errors.
 
 Then hand off to the Quality Inspector ([quality-control.md](quality-control.md)). If editing/rendering fails, attempt another available rendering method before reporting a blocker ([error-recovery.md](error-recovery.md)).
+
+## V3 Standard Editing Enhancement (§3.10)
+
+Preserve the V2 editing workflow and specifications: vertical 9:16, 15-second default duration, 720p output, burned-in captions, natural transitions, fast-paced editing, appropriate sound effects, natural background ambience, American female voiceover. Enhancement is polish within those specs — tighter reaction cuts, clean levels under the voiceover, store ambience that never masks speech — never a format change. Detail: [quality-learning-engines.md](quality-learning-engines.md).

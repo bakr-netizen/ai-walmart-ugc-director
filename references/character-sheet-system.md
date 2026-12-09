@@ -60,3 +60,7 @@ assets/
 ```
 
 Reference images are local production assets. They are excluded from version control by default (see `.gitignore`); remove those lines only if the owner explicitly wants approved references versioned.
+
+## V3 note
+
+Character sheets, reference assets, voice profiles, and strict identity locks are preserved unchanged in V3 (Golden Rule) and support all V3 systems for all four creators. No creator may inherit another creator's identity or voice.

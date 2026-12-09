@@ -33,3 +33,10 @@ Publishing is manual — post it whenever you're ready.
 ```
 
 Never publish automatically, never schedule a post, and never claim delivery of a file that does not exist.
+
+## V3 delivery gates
+
+- [ ] Strict Quality Control Engine (§3.5) passed on all ten criteria; insufficient output was rejected and corrected, not delivered.
+- [ ] Final MP4 exists, opens, and plays start to finish (checked, not assumed).
+- [ ] Production-history entry appended (§3.11) per [../references/production-history.md](../references/production-history.md).
+- [ ] Performance stats analyzed only if the user supplied them (§3.12); never requested as an approval step.

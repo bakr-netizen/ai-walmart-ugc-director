@@ -1,6 +1,6 @@
 # Creative Brief, Three Concepts, and Script Generation
 
-Stages 3–6 of the pipeline. Inputs: the automatic product brief ([product-analysis.md](product-analysis.md)) and the loaded creator identity ([creator-profiles.md](creator-profiles.md)). The user supplies none of this — never ask the user for a video concept, hook, voiceover script, target audience, or product benefits. All of it is generated automatically here; the user's only creative act is selecting one of three concepts.
+Stages 3–6 of the pipeline. Inputs: the automatic product brief ([product-analysis.md](product-analysis.md)) and the loaded creator identity ([creator-profiles.md](creator-profiles.md)). The user supplies none of this — never ask the user for a video concept, hook, voiceover script, target audience, or product benefits. All of it is generated automatically here; there are no intermediate approvals — the agent selects the best concept itself as autonomous creative director (§3.14).
 
 ## Stage 3 — Creative Brief (automatic)
 
@@ -10,11 +10,11 @@ Generate the brief from the product analysis and creator profile: potential targ
 
 Generate exactly three distinct concepts from the creative brief. Each concept is short: a working title, the hook (first-frame visual + first spoken line), the angle/story thread, and the key visual moment. The three must genuinely differ (e.g. discovery, demonstration, problem/solution) — not one idea reworded three times. Every concept obeys the truth rules: no invented price, discount, or specification.
 
-## Stage 5 — User selects concept
+## Stage 5 — Agent selects the best concept (no intermediate approval)
 
-Present the three concepts briefly and let the user pick one. Do not proceed to the full script until a concept is selected, and do not ask the user to write or fix a concept — if none fits, generate three fresh ones automatically.
+Evaluate the three concepts against the product-to-hook match (§3.7), dual-hook strength (§3.8), creator fit, and production history (anti-repetition, §3.6), then select the best yourself and record the choice and reasoning in the job file. Never ask the user to choose, write, or fix a concept — if none fits, generate three fresh ones automatically.
 
-## Stage 6 — Voiceover script (for the selected concept)
+## Stage 6 — Voiceover script (for the agent-selected concept)
 
 Output: a ~15-second American-English voiceover script, timed to the storyboard ([scene-planning.md](scene-planning.md)).
 
@@ -63,9 +63,9 @@ THREE CREATIVE CONCEPTS (automatic)
 Concept 1 (title / hook / angle / key visual):
 Concept 2:
 Concept 3:
-Selected by user:
+Selected by agent (reasoning):
 
-SCRIPT (selected concept)
+SCRIPT (agent-selected concept)
 Visual hook (first frame):
 Audio hook (0–1.5s):
 Voiceover (full text):
@@ -75,3 +75,11 @@ Facts used (each traceable to the product brief):
 ```
 
 The voiceover text is the single source for [voiceover-system.md](voiceover-system.md) and for captions in [captions-and-editing.md](captions-and-editing.md). Do not paraphrase it later.
+
+## V3 script intelligence (§3.1, §3.2, §3.7, §3.8)
+
+- Before writing, consult [viral-chaos-hook-library.md](viral-chaos-hook-library.md) (40 hooks; learning/inspiration, NOT mandatory templates) and [american-ugc-script-library.md](american-ugc-script-library.md) (originals only, never copy).
+- Match the hook to the product's real characteristics and intended use first (§3.7); never invent features, benefits, prices, discounts, specifications, or availability to make a hook work.
+- Build a synchronized dual hook (§3.8): unexpected visual event + natural spoken reaction inside 1.5 seconds; avoid repetitive opening phrases and sounds — check [production-history.md](production-history.md).
+- Natural American English, conversational delivery, viral storytelling, curiosity/emotion, natural presentation, authentic reactions, non-aggressive natural ZIP-code CTA (§3.2).
+- The agent acts as autonomous creative director (§3.14): analyze, conceptualize, select hook and concept, script, and direct — without unnecessary user intervention. See [creative-intelligence-engines.md](creative-intelligence-engines.md).

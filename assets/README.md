@@ -23,3 +23,7 @@ assets/
 Reference images are local production assets and are excluded from git by default (see `../.gitignore`). If the owner wants approved references versioned in the repository, remove the `assets/<creator>/` lines from `.gitignore` and commit them deliberately.
 
 Do not store user product images or finished videos here; those belong in per-production folders outside the skill.
+
+## Production history
+
+`assets/production-history.md` is the persistent production log for the Anti-Repetition (§3.6), Learning & Improvement (§3.11), and Performance Intelligence (§3.12) engines. It ships as an empty template and accumulates one entry per production. Format: [../references/production-history.md](../references/production-history.md). Unlike creator reference images, it is text and is versioned with the skill.

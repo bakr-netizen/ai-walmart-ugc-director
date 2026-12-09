@@ -42,3 +42,7 @@ The product in every still must be recognizably the exact product from the user'
 - [ ] Raw smartphone look — not studio, not cinematic.
 
 A still that fails any item is regenerated with an improved prompt before the video stage. See [error-recovery.md](error-recovery.md).
+
+## V3 consistency and presentation (§3.4, §3.9)
+
+Generate stills for scene continuity: same creator identity, hair/appearance, outfit within connected scenes, Walmart environment, and lighting across scenes; product identity and packaging preserved exactly. Frame product presentation beats deliberately — hero framing, visible-detail close-ups, label side to camera — with no unsupported claims, invented text, or price signs. A failed still is retried with an improved prompt (§3.13), preserving successful scenes. Detail: [creative-intelligence-engines.md](creative-intelligence-engines.md).
